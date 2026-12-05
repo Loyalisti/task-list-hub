@@ -1,0 +1,3695 @@
+{
+"ALFRED_GRIMHANDS_BARCRAWL": {},
+"ANIMAL_MAGNETISM": {
+"quests": [
+"ERNEST_THE_CHICKEN",
+"PRIEST_IN_PERIL",
+"THE_RESTLESS_GHOST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 19,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": true,
+"level": 31,
+"skill": "PRAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "RANGED"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 18,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 35,
+"skill": "WOODCUTTING"
+}
+]
+},
+"ANOTHER_SLICE_OF_HAM": {
+"quests": [
+"DEATH_TO_THE_DORGESHUUN",
+"THE_DIG_SITE",
+"THE_GIANT_DWARF"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "ATTACK"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "PRAYER"
+}
+]
+},
+"AT_FIRST_LIGHT": {
+"quests": [
+"CHILDREN_OF_THE_SUN",
+"EAGLES_PEAK"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 46,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 27,
+"skill": "CONSTRUCTION"
+}
+]
+},
+"A_KINGDOM_DIVIDED": {
+"other": [
+"Architectural Alliance"
+],
+"quests": [
+"THE_ASCENT_OF_ARCEUUS",
+"THE_DEPTHS_OF_DESPAIR",
+"DRUIDIC_RITUAL",
+"THE_FORSAKEN_TOWER",
+"THE_QUEEN_OF_THIEVES",
+"TALE_OF_THE_RIGHTEOUS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 54,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 38,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 35,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 42,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "WOODCUTTING"
+}
+]
+},
+"A_NEW_LEAF": {
+"other": [
+"Have completed at least one farming contract"
+],
+"quests": [
+"PRIEST_IN_PERIL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "FARMING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 35,
+"skill": "COOKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 32,
+"skill": "HERBLORE"
+}
+]
+},
+"A_NIGHT_AT_THE_THEATRE": {
+"quests": [
+"A_TASTE_OF_HOPE"
+]
+},
+"A_PORCINE_OF_INTEREST": {},
+"A_RUFF_SITUATION": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "CRAFTING"
+}
+]
+},
+"A_SHELL_OF_A_FRIEND": {
+"quests": [
+"PRIEST_IN_PERIL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 16,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "CONSTRUCTION"
+}
+]
+},
+"A_SOULS_BANE": {},
+"A_TAIL_OF_TWO_CATS": {
+"quests": [
+"ICTHLARINS_LITTLE_HELPER"
+]
+},
+"A_TASTE_OF_HOPE": {
+"quests": [
+"DARKNESS_OF_HALLOWVALE",
+"DRUIDIC_RITUAL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "ATTACK"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 38,
+"skill": "SLAYER"
+}
+]
+},
+"BARBARIAN_TRAINING": {
+"quests": [
+"TAI_BWO_WANNAI_TRIO",
+"BARBARIAN_TRAINING",
+"BARBARIAN_TRAINING"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 5,
+"skill": "SMITHING"
+}
+]
+},
+"BEAR_YOUR_SOUL": {},
+"BELOW_ICE_MOUNTAIN": {
+"goals": [
+"QUEST_POINTS=16"
+]
+},
+"BENEATH_CURSED_SANDS": {
+"quests": [
+"CONTACT"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "FIREMAKING"
+}
+]
+},
+"BETWEEN_A_ROCK": {
+"quests": [
+"DWARF_CANNON",
+"FISHING_CONTEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "DEFENCE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "SMITHING"
+}
+]
+},
+"BIG_CHOMPY_BIRD_HUNTING": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 5,
+"skill": "FLETCHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "RANGED"
+}
+]
+},
+"BIOHAZARD": {
+"quests": [
+"PLAGUE_CITY"
+]
+},
+"BLACK_KNIGHTS_FORTRESS": {
+"goals": [
+"QUEST_POINTS=12"
+]
+},
+"BONE_VOYAGE": {
+"other": [
+"Kudos 100"
+],
+"quests": [
+"THE_DIG_SITE"
+]
+},
+"CABIN_FEVER": {
+"quests": [
+"PIRATES_TREASURE",
+"RUM_DEAL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 42,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "RANGED"
+}
+]
+},
+"CHILDREN_OF_THE_SUN": {},
+"CLIENT_OF_KOUREND": {
+"quests": [
+"X_MARKS_THE_SPOT"
+]
+},
+"CLOCK_TOWER": {},
+"COLD_WAR": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 34,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 10,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "THIEVING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 50,
+"skill": "WOODCUTTING"
+}
+]
+},
+"CONTACT": {
+"quests": [
+"PRINCE_ALI_RESCUE",
+"ICTHLARINS_LITTLE_HELPER"
+]
+},
+"COOKS_ASSISTANT": {},
+"CRAB_QUEST": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "FISHING"
+}
+]
+},
+"CREATURE_OF_FENKENSTRAIN": {
+"quests": [
+"PRIEST_IN_PERIL",
+"THE_RESTLESS_GHOST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 4,
+"skill": "SMITHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "THIEVING"
+}
+]
+},
+"CURRENT_AFFAIRS": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 22,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "FISHING"
+}
+]
+},
+"CURSE_OF_THE_EMPTY_LORD": {
+"quests": [
+"DESERT_TREASURE_I",
+"THE_RESTLESS_GHOST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 31,
+"skill": "PRAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 53,
+"skill": "THIEVING"
+}
+]
+},
+"DADDYS_HOME": {},
+"DARKNESS_OF_HALLOWVALE": {
+"quests": [
+"IN_AID_OF_THE_MYREQUE"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 26,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 5,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 32,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 33,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "STRENGTH"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 22,
+"skill": "THIEVING"
+}
+]
+},
+"DEATH_ON_THE_ISLE": {
+"quests": [
+"CHILDREN_OF_THE_SUN"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 32,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 34,
+"skill": "THIEVING"
+}
+]
+},
+"DEATH_PLATEAU": {},
+"DEATH_TO_THE_DORGESHUUN": {
+"quests": [
+"THE_LOST_TRIBE"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 23,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 23,
+"skill": "THIEVING"
+}
+]
+},
+"DEFENDER_OF_VARROCK": {
+"quests": [
+"SHIELD_OF_ARRAV",
+"TEMPLE_OF_IKOV",
+"BELOW_ICE_MOUNTAIN",
+"FAMILY_CREST",
+"GARDEN_OF_TRANQUILLITY",
+"WHAT_LIES_BELOW",
+"ROMEO__JULIET",
+"DEMON_SLAYER"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "HUNTER"
+}
+]
+},
+"DEMON_SLAYER": {},
+"DESERT_TREASURE_I": {
+"quests": [
+"THE_DIG_SITE",
+"TEMPLE_OF_IKOV",
+"THE_TOURIST_TRAP",
+"TROLL_STRONGHOLD",
+"PRIEST_IN_PERIL",
+"WATERFALL_QUEST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 53,
+"skill": "THIEVING"
+}
+]
+},
+"DESERT_TREASURE_II__THE_FALLEN_EMPIRE": {
+"quests": [
+"DESERT_TREASURE_I",
+"SECRETS_OF_THE_NORTH",
+"ENAKHRAS_LAMENT",
+"TEMPLE_OF_THE_EYE",
+"THE_GARDEN_OF_DEATH",
+"BELOW_ICE_MOUNTAIN",
+"HIS_FAITHFUL_SERVANTS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 75,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 75,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "CONSTRUCTION"
+}
+]
+},
+"DEVIOUS_MINDS": {
+"quests": [
+"DORICS_QUEST",
+"ENTER_THE_ABYSS",
+"TROLL_STRONGHOLD",
+"WANTED"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "FLETCHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 65,
+"skill": "SMITHING"
+}
+]
+},
+"DORICS_QUEST": {
+"skills": [
+{
+"boostable": true,
+"ironman": true,
+"level": 15,
+"skill": "MINING"
+}
+]
+},
+"DRAGON_SLAYER_I": {
+"goals": [
+"QUEST_POINTS=32"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": true,
+"level": 8,
+"skill": "CRAFTING"
+}
+]
+},
+"DRAGON_SLAYER_II": {
+"goals": [
+"QUEST_POINTS=200"
+],
+"quests": [
+"ANIMAL_MAGNETISM",
+"BARBARIAN_TRAINING",
+"BONE_VOYAGE",
+"CLIENT_OF_KOUREND",
+"DREAM_MENTOR",
+"GHOSTS_AHOY",
+"LEGENDS_QUEST",
+"A_TAIL_OF_TWO_CATS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "HITPOINTS"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 75,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 68,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "THIEVING"
+}
+]
+},
+"DREAM_MENTOR": {
+"goals": [
+"COMBAT_LEVEL=85"
+],
+"quests": [
+"EADGARS_RUSE",
+"LUNAR_DIPLOMACY"
+]
+},
+"DRUIDIC_RITUAL": {},
+"DWARF_CANNON": {},
+"EADGARS_RUSE": {
+"quests": [
+"DRUIDIC_RITUAL",
+"TROLL_STRONGHOLD"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 31,
+"skill": "HERBLORE"
+}
+]
+},
+"EAGLES_PEAK": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 27,
+"skill": "HUNTER"
+}
+]
+},
+"ELEMENTAL_WORKSHOP_I": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 30,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "SMITHING"
+}
+]
+},
+"ELEMENTAL_WORKSHOP_II": {
+"quests": [
+"ELEMENTAL_WORKSHOP_I"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "SMITHING"
+}
+]
+},
+"ENAKHRAS_LAMENT": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 45,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 39,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 45,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 43,
+"skill": "PRAYER"
+}
+]
+},
+"ENLIGHTENED_JOURNEY": {
+"goals": [
+"QUEST_POINTS=20"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "FARMING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 36,
+"skill": "CRAFTING"
+}
+]
+},
+"ENTER_THE_ABYSS": {
+"quests": [
+"RUNE_MYSTERIES"
+]
+},
+"ERNEST_THE_CHICKEN": {},
+"ETHICALLY_ACQUIRED_ANTIQUITIES": {
+"quests": [
+"CHILDREN_OF_THE_SUN",
+"SHIELD_OF_ARRAV"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "THIEVING"
+}
+]
+},
+"FAIRYTALE_II__CURE_A_QUEEN": {
+"quests": [
+"DRUIDIC_RITUAL",
+"FAIRYTALE_I__GROWING_PAINS"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 49,
+"skill": "FARMING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 57,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "THIEVING"
+}
+]
+},
+"FAIRYTALE_I__GROWING_PAINS": {
+"quests": [
+"LOST_CITY",
+"NATURE_SPIRIT"
+]
+},
+"FALLEN_FROM_GRACE": {
+"quests": [
+"PANDEMONIUM"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 47,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 53,
+"skill": "MINING"
+}
+]
+},
+"FAMILY_CREST": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 59,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "SMITHING"
+}
+]
+},
+"FAMILY_PEST": {
+"quests": [
+"FAMILY_CREST"
+]
+},
+"FIGHT_ARENA": {},
+"FISHING_CONTEST": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "FISHING"
+}
+]
+},
+"FORGETTABLE_TALE": {
+"quests": [
+"THE_GIANT_DWARF",
+"FISHING_CONTEST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 22,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 17,
+"skill": "FARMING"
+}
+]
+},
+"GARDEN_OF_TRANQUILLITY": {
+"quests": [
+"CREATURE_OF_FENKENSTRAIN"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "FARMING"
+}
+]
+},
+"GERTRUDES_CAT": {},
+"GETTING_AHEAD": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 26,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "CRAFTING"
+}
+]
+},
+"GHOSTS_AHOY": {
+"quests": [
+"PRIEST_IN_PERIL",
+"THE_RESTLESS_GHOST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "COOKING"
+}
+]
+},
+"GOBLIN_DIPLOMACY": {},
+"GRIM_TALES": {
+"quests": [
+"DRUIDIC_RITUAL",
+"WITCHS_HOUSE"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 59,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 45,
+"skill": "FARMING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 52,
+"skill": "HERBLORE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 58,
+"skill": "THIEVING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 71,
+"skill": "WOODCUTTING"
+}
+]
+},
+"HAUNTED_MINE": {
+"quests": [
+"PRIEST_IN_PERIL"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 35,
+"skill": "CRAFTING"
+}
+]
+},
+"HAZEEL_CULT": {},
+"HEROES_QUEST": {
+"goals": [
+"QUEST_POINTS=55"
+],
+"quests": [
+"DRAGON_SLAYER_I",
+"DRUIDIC_RITUAL",
+"LOST_CITY",
+"MERLINS_CRYSTAL",
+"SHIELD_OF_ARRAV"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 53,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 53,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "HERBLORE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "MINING"
+}
+]
+},
+"HIS_FAITHFUL_SERVANTS": {
+"quests": [
+"PRIEST_IN_PERIL"
+]
+},
+"HOLY_GRAIL": {
+"quests": [
+"MERLINS_CRYSTAL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "ATTACK"
+}
+]
+},
+"HOPESPEARS_WILL": {
+"quests": [
+"DESERT_TREASURE_I",
+"FAIRYTALE_II__CURE_A_QUEEN",
+"LAND_OF_THE_GOBLINS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "PRAYER"
+}
+],
+"started": [
+"THE_RESTLESS_GHOST"
+]
+},
+"HORROR_FROM_THE_DEEP": {
+"quests": [
+"ALFRED_GRIMHANDS_BARCRAWL"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 35,
+"skill": "AGILITY"
+}
+]
+},
+"ICTHLARINS_LITTLE_HELPER": {
+"quests": [
+"GERTRUDES_CAT"
+]
+},
+"IMP_CATCHER": {},
+"INTO_THE_TOMBS": {
+"quests": [
+"BENEATH_CURSED_SANDS"
+]
+},
+"IN_AID_OF_THE_MYREQUE": {
+"quests": [
+"IN_SEARCH_OF_THE_MYREQUE"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 16,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 7,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 50,
+"skill": "SMITHING"
+}
+]
+},
+"IN_SEARCH_OF_KNOWLEDGE": {},
+"IN_SEARCH_OF_THE_MYREQUE": {
+"quests": [
+"NATURE_SPIRIT"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "AGILITY"
+}
+]
+},
+"JUNGLE_POTION": {
+"quests": [
+"DRUIDIC_RITUAL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 3,
+"skill": "HERBLORE"
+}
+]
+},
+"KINGS_RANSOM": {
+"quests": [
+"BLACK_KNIGHTS_FORTRESS",
+"HOLY_GRAIL",
+"MURDER_MYSTERY",
+"ONE_SMALL_FAVOUR"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "DEFENCE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "MAGIC"
+}
+]
+},
+"LAIR_OF_TARN_RAZORLOR": {
+"quests": [
+"HAUNTED_MINE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "SLAYER"
+}
+]
+},
+"LAND_OF_THE_GOBLINS": {
+"quests": [
+"ANOTHER_SLICE_OF_HAM",
+"FISHING_CONTEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 38,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "FISHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "HERBLORE"
+}
+]
+},
+"LEARNING_THE_ROPES": {},
+"LEGENDS_QUEST": {
+"goals": [
+"QUEST_POINTS=107"
+],
+"quests": [
+"FAMILY_CREST",
+"HEROES_QUEST",
+"SHILO_VILLAGE",
+"UNDERGROUND_PASS",
+"WATERFALL_QUEST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 45,
+"skill": "HERBLORE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 56,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 52,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 42,
+"skill": "PRAYER"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "SMITHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "STRENGTH"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "THIEVING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "WOODCUTTING"
+}
+]
+},
+"LOST_CITY": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 31,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 36,
+"skill": "WOODCUTTING"
+}
+]
+},
+"LUNAR_DIPLOMACY": {
+"quests": [
+"THE_FREMENNIK_TRIALS",
+"LOST_CITY",
+"RUNE_MYSTERIES",
+"SHILO_VILLAGE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 61,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "DEFENCE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 49,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 5,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "WOODCUTTING"
+}
+]
+},
+"MAGE_ARENA_I": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "MAGIC"
+}
+]
+},
+"MAGE_ARENA_II": {
+"quests": [
+"MAGE_ARENA_I"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 75,
+"skill": "MAGIC"
+}
+]
+},
+"MAKING_FRIENDS_WITH_MY_ARM": {
+"quests": [
+"COLD_WAR",
+"MY_ARMS_BIG_ADVENTURE",
+"ROMEO__JULIET",
+"SWAN_SONG"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 68,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 35,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 66,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 72,
+"skill": "MINING"
+}
+]
+},
+"MAKING_HISTORY": {
+"quests": [
+"PRIEST_IN_PERIL",
+"THE_RESTLESS_GHOST"
+]
+},
+"MEAT_AND_GREET": {
+"quests": [
+"CHILDREN_OF_THE_SUN"
+]
+},
+"MERLINS_CRYSTAL": {},
+"MISTHALIN_MYSTERY": {},
+"MONKEY_MADNESS_I": {
+"quests": [
+"THE_GRAND_TREE",
+"TREE_GNOME_VILLAGE"
+]
+},
+"MONKEY_MADNESS_II": {
+"quests": [
+"ENLIGHTENED_JOURNEY",
+"THE_EYES_OF_GLOUPHRIE",
+"RECIPE_FOR_DISASTER__KING_AWOWOGEI",
+"TROLL_STRONGHOLD",
+"WATCHTOWER"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 69,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "THIEVING"
+}
+]
+},
+"MONKS_FRIEND": {},
+"MOUNTAIN_DAUGHTER": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "AGILITY"
+}
+]
+},
+"MOURNINGS_END_PART_I": {
+"quests": [
+"BIG_CHOMPY_BIRD_HUNTING",
+"ROVING_ELVES",
+"SHEEP_HERDER"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "RANGED"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "THIEVING"
+}
+]
+},
+"MOURNINGS_END_PART_II": {
+"quests": [
+"MOURNINGS_END_PART_I"
+]
+},
+"MUDFOOTS_BIG_ADVENTURE": {},
+"MURDER_MYSTERY": {},
+"MY_ARMS_BIG_ADVENTURE": {
+"quests": [
+"EADGARS_RUSE",
+"THE_FEUD",
+"JUNGLE_POTION"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 29,
+"skill": "FARMING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "WOODCUTTING"
+}
+]
+},
+"NATURE_SPIRIT": {
+"quests": [
+"PRIEST_IN_PERIL",
+"THE_RESTLESS_GHOST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": true,
+"level": 18,
+"skill": "CRAFTING"
+}
+]
+},
+"OBSERVATORY_QUEST": {},
+"OLAFS_QUEST": {
+"quests": [
+"THE_FREMENNIK_TRIALS"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "WOODCUTTING"
+}
+]
+},
+"ONE_SMALL_FAVOUR": {
+"quests": [
+"RUNE_MYSTERIES",
+"SHILO_VILLAGE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 36,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 18,
+"skill": "HERBLORE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "SMITHING"
+}
+]
+},
+"PANDEMONIUM": {},
+"PERILOUS_MOONS": {
+"quests": [
+"TWILIGHTS_PROMISE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "FISHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "CONSTRUCTION"
+}
+]
+},
+"PIRATES_TREASURE": {},
+"PLAGUE_CITY": {},
+"PRIEST_IN_PERIL": {},
+"PRINCE_ALI_RESCUE": {},
+"PRYING_TIMES": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 12,
+"skill": "SAILING"
+}
+]
+},
+"RAG_AND_BONE_MAN_I": {},
+"RAG_AND_BONE_MAN_II": {
+"quests": [
+"THE_FREMENNIK_TRIALS",
+"HORROR_FROM_THE_DEEP",
+"RAG_AND_BONE_MAN_I",
+"SKIPPY_AND_THE_MOGRES"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "DEFENCE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "SLAYER"
+}
+],
+"started": [
+"CREATURE_OF_FENKENSTRAIN",
+"WATERFALL_QUEST",
+"ZOGRE_FLESH_EATERS"
+]
+},
+"RAG_AND_BONE_MAN_III": {
+"quests": [
+"RAG_AND_BONE_MAN_II",
+"DRAGON_SLAYER_I",
+"THE_GREAT_BRAIN_ROBBERY",
+"DEFENDER_OF_VARROCK",
+"TOWER_OF_LIFE",
+"A_SOULS_BANE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 58,
+"skill": "SLAYER"
+}
+]
+},
+"RATCATCHERS": {
+"quests": [
+"ICTHLARINS_LITTLE_HELPER"
+],
+"started": [
+"THE_GIANT_DWARF"
+]
+},
+"RECIPE_FOR_DISASTER": {
+"quests": [
+"RECIPE_FOR_DISASTER__CULINAROMANCER"
+]
+},
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST": {
+"quests": [
+"COOKS_ASSISTANT"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "COOKING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__CULINAROMANCER": {
+"goals": [
+"QUEST_POINTS=175"
+],
+"quests": [
+"DESERT_TREASURE_I",
+"HORROR_FROM_THE_DEEP",
+"RECIPE_FOR_DISASTER__MOUNTAIN_DWARF",
+"RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE",
+"RECIPE_FOR_DISASTER__PIRATE_PETE",
+"RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE",
+"RECIPE_FOR_DISASTER__EVIL_DAVE",
+"RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE",
+"RECIPE_FOR_DISASTER__SIR_AMIK_VARZE",
+"RECIPE_FOR_DISASTER__KING_AWOWOGEI"
+]
+},
+"RECIPE_FOR_DISASTER__EVIL_DAVE": {
+"quests": [
+"GERTRUDES_CAT",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST",
+"SHADOW_OF_THE_STORM"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "COOKING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__KING_AWOWOGEI": {
+"quests": [
+"MONKEY_MADNESS_I",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 70,
+"skill": "COOKING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE": {
+"quests": [
+"BIG_CHOMPY_BIRD_HUNTING",
+"BIOHAZARD",
+"DEMON_SLAYER",
+"MURDER_MYSTERY",
+"NATURE_SPIRIT",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST",
+"WITCHS_HOUSE"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "COOKING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__MOUNTAIN_DWARF": {
+"quests": [
+"FISHING_CONTEST",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+]
+},
+"RECIPE_FOR_DISASTER__PIRATE_PETE": {
+"quests": [
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 31,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 42,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 31,
+"skill": "SMITHING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__SIR_AMIK_VARZE": {
+"quests": [
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": true,
+"level": 20,
+"skill": "FARMING"
+}
+],
+"started": [
+"LEGENDS_QUEST"
+]
+},
+"RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE": {
+"quests": [
+"BIG_CHOMPY_BIRD_HUNTING",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 41,
+"skill": "COOKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "FIREMAKING"
+}
+]
+},
+"RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE": {
+"quests": [
+"GOBLIN_DIPLOMACY",
+"RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"
+]
+},
+"RECRUITMENT_DRIVE": {
+"quests": [
+"BLACK_KNIGHTS_FORTRESS",
+"DRUIDIC_RITUAL"
+]
+},
+"REGICIDE": {
+"quests": [
+"UNDERGROUND_PASS"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 56,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "CRAFTING"
+}
+]
+},
+"ROMEO__JULIET": {},
+"ROVING_ELVES": {
+"quests": [
+"REGICIDE",
+"WATERFALL_QUEST"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 56,
+"skill": "AGILITY"
+}
+]
+},
+"ROYAL_TROUBLE": {
+"quests": [
+"THRONE_OF_MISCELLANIA"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "SLAYER"
+}
+]
+},
+"RUM_DEAL": {
+"quests": [
+"PRIEST_IN_PERIL",
+"ZOGRE_FLESH_EATERS"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 42,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "FARMING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 50,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 47,
+"skill": "PRAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 42,
+"skill": "SLAYER"
+}
+]
+},
+"RUNE_MYSTERIES": {},
+"SCORPION_CATCHER": {
+"quests": [
+"ALFRED_GRIMHANDS_BARCRAWL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 31,
+"skill": "PRAYER"
+}
+]
+},
+"SCRAMBLED": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 38,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 36,
+"skill": "COOKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 35,
+"skill": "SMITHING"
+}
+]
+},
+"SEA_SLUG": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "FIREMAKING"
+}
+]
+},
+"SECRETS_OF_THE_NORTH": {
+"quests": [
+"MAKING_FRIENDS_WITH_MY_ARM",
+"THE_GENERALS_SHADOW",
+"DEVIOUS_MINDS",
+"HAZEEL_CULT"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 69,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 64,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 56,
+"skill": "HUNTER"
+}
+]
+},
+"SHADES_OF_MORTTON": {
+"quests": [
+"DRUIDIC_RITUAL",
+"PRIEST_IN_PERIL"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 5,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 15,
+"skill": "HERBLORE"
+}
+]
+},
+"SHADOWS_OF_CUSTODIA": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 54,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "FISHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 41,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 36,
+"skill": "HUNTER"
+}
+]
+},
+"SHADOW_OF_THE_STORM": {
+"quests": [
+"DEMON_SLAYER",
+"THE_GOLEM"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 30,
+"skill": "CRAFTING"
+}
+]
+},
+"SHEEP_HERDER": {},
+"SHEEP_SHEARER": {},
+"SHIELD_OF_ARRAV": {},
+"SHILO_VILLAGE": {
+"quests": [
+"JUNGLE_POTION"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 32,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": true,
+"level": 4,
+"skill": "SMITHING"
+}
+]
+},
+"SINS_OF_THE_FATHER": {
+"quests": [
+"A_TASTE_OF_HOPE",
+"VAMPYRE_SLAYER"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "ATTACK"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 56,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "FLETCHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 49,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "WOODCUTTING"
+}
+]
+},
+"SKIPPY_AND_THE_MOGRES": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "COOKING"
+}
+]
+},
+"SLEEPING_GIANTS": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "SMITHING"
+}
+]
+},
+"SONG_OF_THE_ELVES": {
+"quests": [
+"DRUIDIC_RITUAL",
+"MAKING_HISTORY",
+"MOURNINGS_END_PART_II"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "FARMING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "WOODCUTTING"
+}
+]
+},
+"SPIRITS_OF_THE_ELID": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 33,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 37,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 37,
+"skill": "RANGED"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 37,
+"skill": "THIEVING"
+}
+]
+},
+"SWAN_SONG": {
+"goals": [
+"QUEST_POINTS=100"
+],
+"quests": [
+"GARDEN_OF_TRANQUILLITY",
+"ONE_SMALL_FAVOUR"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 62,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 42,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 62,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 66,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 45,
+"skill": "SMITHING"
+}
+]
+},
+"TAI_BWO_WANNAI_TRIO": {
+"quests": [
+"JUNGLE_POTION"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 15,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 5,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 65,
+"skill": "FISHING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 34,
+"skill": "HERBLORE"
+}
+]
+},
+"TALE_OF_THE_RIGHTEOUS": {
+"quests": [
+"CLIENT_OF_KOUREND"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 16,
+"skill": "STRENGTH"
+}
+]
+},
+"TEARS_OF_GUTHIX": {
+"goals": [
+"QUEST_POINTS=43"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 49,
+"skill": "FIREMAKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "MINING"
+}
+]
+},
+"TEMPLE_OF_IKOV": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "RANGED"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 42,
+"skill": "THIEVING"
+}
+]
+},
+"TEMPLE_OF_THE_EYE": {
+"quests": [
+"ENTER_THE_ABYSS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "RUNECRAFT"
+}
+]
+},
+"THE_ASCENT_OF_ARCEUUS": {
+"quests": [
+"CLIENT_OF_KOUREND"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 12,
+"skill": "HUNTER"
+}
+]
+},
+"THE_BIRDS_AND_THE_WASPS": {},
+"THE_BLOOD_MOON_RISES": {
+"quests": [
+"A_NIGHT_AT_THE_THEATRE",
+"SINS_OF_THE_FATHER"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 74,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 74,
+"skill": "WOODCUTTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 72,
+"skill": "SMITHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 72,
+"skill": "COOKING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "FLETCHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 66,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 64,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 64,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 57,
+"skill": "MAGIC"
+}
+]
+},
+"THE_CORSAIR_CURSE": {},
+"THE_CURSE_OF_ARRAV": {
+"quests": [
+"DEFENDER_OF_VARROCK",
+"TROLL_ROMANCE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 64,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "RANGED"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 61,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 58,
+"skill": "STRENGTH"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 37,
+"skill": "SLAYER"
+}
+]
+},
+"THE_DEPTHS_OF_DESPAIR": {
+"quests": [
+"CLIENT_OF_KOUREND"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 18,
+"skill": "AGILITY"
+}
+]
+},
+"THE_DIG_SITE": {
+"quests": [
+"DRUIDIC_RITUAL"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 10,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 10,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "THIEVING"
+}
+]
+},
+"THE_ENCHANTED_KEY": {
+"quests": [
+"MAKING_HISTORY"
+]
+},
+"THE_EYES_OF_GLOUPHRIE": {
+"quests": [
+"THE_GRAND_TREE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 5,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 46,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": true,
+"level": 13,
+"skill": "RUNECRAFT"
+}
+]
+},
+"THE_FEUD": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "THIEVING"
+}
+]
+},
+"THE_FINAL_DAWN": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 66,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "FLETCHING"
+}
+]
+},
+"THE_FORSAKEN_TOWER": {
+"quests": [
+"CLIENT_OF_KOUREND"
+]
+},
+"THE_FRACTURED_ARCHIVE": {},
+"THE_FREMENNIK_EXILES": {
+"quests": [
+"THE_FREMENNIK_ISLES",
+"LUNAR_DIPLOMACY",
+"MOUNTAIN_DAUGHTER",
+"HEROES_QUEST"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "FISHING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "SMITHING"
+}
+]
+},
+"THE_FREMENNIK_ISLES": {
+"quests": [
+"THE_FREMENNIK_TRIALS"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 46,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 56,
+"skill": "WOODCUTTING"
+}
+]
+},
+"THE_FREMENNIK_TRIALS": {},
+"THE_FROZEN_DOOR": {
+"quests": [
+"DESERT_TREASURE_I"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "HITPOINTS"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "RANGED"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 70,
+"skill": "STRENGTH"
+}
+]
+},
+"THE_GARDEN_OF_DEATH": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "FARMING"
+}
+]
+},
+"THE_GENERALS_SHADOW": {
+"quests": [
+"CURSE_OF_THE_EMPTY_LORD",
+"FIGHT_ARENA"
+]
+},
+"THE_GIANT_DWARF": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 12,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 16,
+"skill": "FIREMAKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 33,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 14,
+"skill": "THIEVING"
+}
+]
+},
+"THE_GOLEM": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "CRAFTING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "THIEVING"
+}
+]
+},
+"THE_GRAND_TREE": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "AGILITY"
+}
+]
+},
+"THE_GRAVEYARD": {
+"quests": [
+"THE_FREMENNIK_EXILES",
+"OLAFS_QUEST",
+"PANDEMONIUM"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 56,
+"skill": "WOODCUTTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 54,
+"skill": "FLETCHING"
+}
+]
+},
+"THE_GREAT_BRAIN_ROBBERY": {
+"quests": [
+"CABIN_FEVER",
+"CREATURE_OF_FENKENSTRAIN",
+"RECIPE_FOR_DISASTER__PIRATE_PETE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 16,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 50,
+"skill": "PRAYER"
+}
+]
+},
+"THE_HAND_IN_THE_SAND": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 49,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 17,
+"skill": "THIEVING"
+}
+]
+},
+"THE_HEART_OF_DARKNESS": {
+"quests": [
+"TWILIGHTS_PROMISE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 55,
+"skill": "MINING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 46,
+"skill": "AGILITY"
+}
+]
+},
+"THE_IDES_OF_MILK": {},
+"THE_KNIGHTS_SWORD": {
+"skills": [
+{
+"boostable": true,
+"ironman": true,
+"level": 10,
+"skill": "COOKING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 10,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 15,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 15,
+"skill": "SMITHING"
+}
+]
+},
+"THE_LOST_TRIBE": {
+"quests": [
+"GOBLIN_DIPLOMACY",
+"RUNE_MYSTERIES"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 13,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 17,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 13,
+"skill": "THIEVING"
+}
+]
+},
+"THE_PATH_OF_GLOUPHRIE": {
+"quests": [
+"THE_EYES_OF_GLOUPHRIE",
+"WATERFALL_QUEST",
+"TREE_GNOME_VILLAGE"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 60,
+"skill": "STRENGTH"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 56,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 56,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 47,
+"skill": "RANGED"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "AGILITY"
+}
+]
+},
+"THE_QUEEN_OF_THIEVES": {
+"quests": [
+"CLIENT_OF_KOUREND"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "THIEVING"
+}
+]
+},
+"THE_RED_REEF": {
+"quests": [
+"TROUBLED_TORTUGANS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 52,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "SMITHING"
+}
+]
+},
+"THE_RESTLESS_GHOST": {},
+"THE_RIBBITING_TALE_OF_A_LILY_PAD_LABOUR_DISPUTE": {
+"quests": [
+"CHILDREN_OF_THE_SUN"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 15,
+"skill": "WOODCUTTING"
+}
+]
+},
+"THE_SLUG_MENACE": {
+"quests": [
+"SEA_SLUG",
+"WANTED"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "CRAFTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "RUNECRAFT"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "THIEVING"
+}
+]
+},
+"THE_TOURIST_TRAP": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 10,
+"skill": "FLETCHING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 20,
+"skill": "SMITHING"
+}
+]
+},
+"THE_WRITINGS_ON_THE_WALL": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 22,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 20,
+"skill": "THIEVING"
+}
+]
+},
+"THRONE_OF_MISCELLANIA": {
+"quests": [
+"THE_FREMENNIK_TRIALS",
+"HEROES_QUEST"
+]
+},
+"TOWER_OF_LIFE": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 10,
+"skill": "CONSTRUCTION"
+}
+]
+},
+"TREE_GNOME_VILLAGE": {},
+"TRIBAL_TOTEM": {
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 21,
+"skill": "THIEVING"
+}
+]
+},
+"TROLL_ROMANCE": {
+"quests": [
+"TROLL_STRONGHOLD"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 28,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": true,
+"level": 45,
+"skill": "WOODCUTTING"
+}
+]
+},
+"TROLL_STRONGHOLD": {
+"quests": [
+"DEATH_PLATEAU"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 15,
+"skill": "AGILITY"
+}
+]
+},
+"TROUBLED_TORTUGANS": {
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 51,
+"skill": "SLAYER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 48,
+"skill": "CONSTRUCTION"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "SAILING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 45,
+"skill": "HUNTER"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 40,
+"skill": "WOODCUTTING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 34,
+"skill": "CRAFTING"
+}
+]
+},
+"TWILIGHTS_PROMISE": {
+"quests": [
+"CHILDREN_OF_THE_SUN"
+]
+},
+"UNDERGROUND_PASS": {
+"quests": [
+"BIOHAZARD"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 25,
+"skill": "RANGED"
+}
+]
+},
+"VALE_TOTEMS": {},
+"VAMPYRE_SLAYER": {},
+"WANTED": {
+"goals": [
+"QUEST_POINTS=32"
+],
+"quests": [
+"THE_LOST_TRIBE",
+"PRIEST_IN_PERIL",
+"RECRUITMENT_DRIVE"
+],
+"started": [
+"ENTER_THE_ABYSS"
+]
+},
+"WATCHTOWER": {
+"quests": [
+"DRUIDIC_RITUAL"
+],
+"skills": [
+{
+"boostable": true,
+"ironman": false,
+"level": 25,
+"skill": "AGILITY"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 14,
+"skill": "HERBLORE"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 15,
+"skill": "MAGIC"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 40,
+"skill": "MINING"
+},
+{
+"boostable": true,
+"ironman": false,
+"level": 15,
+"skill": "THIEVING"
+}
+]
+},
+"WATERFALL_QUEST": {},
+"WHAT_LIES_BELOW": {
+"quests": [
+"RUNE_MYSTERIES"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 35,
+"skill": "RUNECRAFT"
+}
+]
+},
+"WHILE_GUTHIX_SLEEPS": {
+"goals": [
+"QUEST_POINTS=180"
+],
+"quests": [
+"DEFENDER_OF_VARROCK",
+"THE_PATH_OF_GLOUPHRIE",
+"FIGHT_ARENA",
+"DREAM_MENTOR",
+"THE_HAND_IN_THE_SAND",
+"WANTED",
+"TEMPLE_OF_THE_EYE",
+"TEARS_OF_GUTHIX",
+"NATURE_SPIRIT",
+"A_TAIL_OF_TWO_CATS"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 72,
+"skill": "THIEVING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 67,
+"skill": "MAGIC"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 66,
+"skill": "AGILITY"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "FARMING"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 65,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 62,
+"skill": "HUNTER"
+}
+]
+},
+"WITCHS_HOUSE": {},
+"WITCHS_POTION": {},
+"X_MARKS_THE_SPOT": {},
+"ZOGRE_FLESH_EATERS": {
+"quests": [
+"BIG_CHOMPY_BIRD_HUNTING",
+"JUNGLE_POTION"
+],
+"skills": [
+{
+"boostable": false,
+"ironman": false,
+"level": 8,
+"skill": "HERBLORE"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 30,
+"skill": "RANGED"
+},
+{
+"boostable": false,
+"ironman": false,
+"level": 4,
+"skill": "SMITHING"
+}
+]
+}
+}

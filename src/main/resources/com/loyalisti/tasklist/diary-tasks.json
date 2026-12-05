@@ -1,0 +1,5141 @@
+{
+ "DIARY_ARDOUGNE_EASY": [
+  {
+   "task": "Have Wizard Cromperty teleport you to the Rune Essence mine.",
+   "check": "p1196:0",
+   "quests": [
+    "Rune Mysteries"
+   ]
+  },
+  {
+   "task": "Steal a cake from the Ardougne market stalls.",
+   "check": "p1196:1",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Sell Silk to Silk trader in Ardougne for 60 coins each.",
+   "check": "p1196:2"
+  },
+  {
+   "task": "Use the altar in East Ardougne's church.",
+   "check": "p1196:4"
+  },
+  {
+   "task": "Go out fishing on the Fishing Trawler",
+   "check": "p1196:5"
+  },
+  {
+   "task": "Enter the Combat Training Camp north of W. Ardougne.",
+   "check": "p1196:6",
+   "quests": [
+    "Biohazard"
+   ]
+  },
+  {
+   "task": "Have Tindel Marchant identify a Rusted Sword for you.",
+   "check": "p1196:7"
+  },
+  {
+   "task": "Use the Ardougne Lever to teleport to the Wilderness.",
+   "check": "p1196:9"
+  },
+  {
+   "task": "View Aleck's Hunter Emporium in Yanille.",
+   "check": "p1196:11"
+  },
+  {
+   "task": "Check what pets you have Insured with Probita in Ardougne.",
+   "check": "p1196:12"
+  }
+ ],
+ "DIARY_ARDOUGNE_ELITE": [
+  {
+   "task": "Catch a Manta ray in the Fishing Trawler and cook it in Port Khazard.",
+   "check": "p1197:6",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 81,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 91,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Picklock the door to the basement of Yanille Agility Dungeon.",
+   "check": "p1197:7",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 82,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pickpocket a Hero.",
+   "check": "p1197:9",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 80,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Make a rune crossbow yourself from scratch within Witchaven or Yanille.",
+   "check": "p1197:8",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 10,
+     "boostable": false
+    },
+    {
+     "skill": "SMITHING",
+     "level": 91,
+     "boostable": false
+    },
+    {
+     "skill": "FLETCHING",
+     "level": 69,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Imbue a Salve amulet at Nightmare Zone, or equip a Salve amulet that was imbued there.",
+   "check": "p1197:10",
+   "quests": [
+    "Haunted Mine"
+   ]
+  },
+  {
+   "task": "Pick some Torstol from the patch north of Ardougne.",
+   "check": "p1197:11",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 85,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of Ardougne's rooftop agility course.",
+   "check": "p1197:12",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cast Ice Barrage on another player within Castle Wars.",
+   "check": "p1197:13",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 94,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Desert Treasure I"
+   ]
+  }
+ ],
+ "DIARY_ARDOUGNE_HARD": [
+  {
+   "task": "Recharge some Jewellery at the Totem in the Legends Guild.",
+   "check": "p1196:26",
+   "quests": [
+    "Legends' Quest"
+   ]
+  },
+  {
+   "task": "Enter the Magic Guild.",
+   "check": "p1196:27",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 66,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Steal from a chest in Ardougne Castle.",
+   "check": "p1196:28",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 72,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have a zookeeper put you in Ardougne Zoo's monkey cage.",
+   "check": "p1196:29",
+   "quests": [
+    "Monkey Madness I"
+   ]
+  },
+  {
+   "task": "Teleport to the Watchtower.",
+   "check": "p1196:30",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 58,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Watchtower"
+   ]
+  },
+  {
+   "task": "Catch a Red Salamander.",
+   "check": "p1196:31",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 59,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Check the health of a Palm tree near tree gnome village.",
+   "check": "p1197:0",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pick some Poison Ivy berries from the patch south of Ardougne.",
+   "check": "p1197:1",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith a Mithril platebody near Ardougne.",
+   "check": "p1197:2",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter your POH from Yanille.",
+   "check": "p1197:3",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith a Dragon sq shield in West Ardougne.",
+   "check": "p1197:4",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 60,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Plague City"
+   ]
+  },
+  {
+   "task": "Craft some Death runes from Essence.",
+   "check": "p1197:5",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 65,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Mourning's End Part II"
+   ]
+  }
+ ],
+ "DIARY_ARDOUGNE_MEDIUM": [
+  {
+   "task": "Enter the Unicorn pen in Ardougne zoo using Fairy rings.",
+   "check": "p1196:13"
+  },
+  {
+   "task": "Grapple over Yanille's south wall.",
+   "check": "p1196:14",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 39,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 38,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 21,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Harvest some strawberries from the Ardougne farming patch.",
+   "check": "p1196:15",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 31,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cast the Ardougne Teleport spell.",
+   "check": "p1196:16",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 51,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Plague City"
+   ]
+  },
+  {
+   "task": "Travel to Castlewars by Hot Air Balloon.",
+   "check": "p1196:17",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Enlightened Journey"
+   ]
+  },
+  {
+   "task": "Claim buckets of sand from Bert in Yanille.",
+   "check": "p1196:18",
+   "quests": [
+    "The Hand in the Sand",
+    "Ultimate Ironman"
+   ]
+  },
+  {
+   "task": "Catch any fish on the Fishing Platform.",
+   "check": "p1196:19"
+  },
+  {
+   "task": "Pickpocket the master farmer north of Ardougne.",
+   "check": "p1196:20",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 38,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Collect some Nightshade from the Skavid Caves.",
+   "check": "p1196:21",
+   "quests": [
+    "Watchtower"
+   ]
+  },
+  {
+   "task": "Kill a swordchick in the Tower of Life.",
+   "check": "p1196:23",
+   "kill": "Swordchick",
+   "quests": [
+    "Tower of Life"
+   ]
+  },
+  {
+   "task": "Equip Iban's upgraded staff or upgrade an Iban staff.",
+   "check": "p1196:24",
+   "quests": [
+    "Underground Pass"
+   ]
+  },
+  {
+   "task": "Visit the Island East of the Necromancer's Tower.",
+   "check": "p1196:25"
+  }
+ ],
+ "DIARY_DESERT_EASY": [
+  {
+   "task": "Catch a Golden Warbler.",
+   "check": "p1198:1",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Mine 5 clay in the north-eastern desert.",
+   "check": "p1198:2"
+  },
+  {
+   "task": "Enter the Kalphite Hive.",
+   "check": "p1198:3"
+  },
+  {
+   "task": "Enter the Desert with a set of Desert robes equipped.",
+   "check": "p1198:4"
+  },
+  {
+   "task": "Kill a Vulture",
+   "check": "p1198:5",
+   "kill": "Vulture"
+  },
+  {
+   "task": "Have the Nardah Herbalist clean a Herb for you.",
+   "check": "p1198:6"
+  },
+  {
+   "task": "Collect 5 Potato Cactus from the Kalphite Hive.",
+   "check": "p1198:7"
+  },
+  {
+   "task": "Sell some artefacts to Simon Templeton.",
+   "check": "p1198:8"
+  },
+  {
+   "task": "Open the Sarcophagus in the first room of Pyramid Plunder",
+   "check": "p1198:9",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 21,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cut a desert cactus open to fill a waterskin.",
+   "check": "p1198:10"
+  },
+  {
+   "task": "Travel from the Shantay Pass to Pollnivneach by Magic Carpet.",
+   "check": "p1198:11"
+  }
+ ],
+ "DIARY_DESERT_ELITE": [
+  {
+   "task": "Bake a wild pie at the Nardah Clay Oven.",
+   "check": "p1199:2",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 85,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Cast Ice Barrage against a foe in the Desert",
+   "check": "p1199:4",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 94,
+     "boostable": true
+    }
+   ],
+   "quests": [
+    "Desert Treasure I"
+   ]
+  },
+  {
+   "task": "Fletch some Dragon darts at the Bedabin Camp.",
+   "check": "p1199:5",
+   "skills": [
+    {
+     "skill": "FLETCHING",
+     "level": 95,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Speak to the KQ head in your POH.",
+   "check": "p1199:6",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 78,
+     "boostable": true
+    }
+   ],
+   "quests": [
+    "Priest in Peril"
+   ]
+  },
+  {
+   "task": "Steal from the Grand Gold Chest in the final room of Pyramid Plunder.",
+   "check": "p1199:7",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 91,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Restore at least 85 Prayer points when praying at the Altar in Sophanem.",
+   "check": "p1199:8",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 85,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_DESERT_HARD": [
+  {
+   "task": "Knock out and pickpocket a Menaphite Thug.",
+   "check": "p1198:24",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 65,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Feud"
+   ]
+  },
+  {
+   "task": "Mine some Granite.",
+   "check": "p1198:25",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Refill your waterskins in the Desert using Lunar magic.",
+   "check": "p1198:26",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 68,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Dream Mentor"
+   ]
+  },
+  {
+   "task": "Kill the Kalphite Queen.",
+   "check": "p1198:27",
+   "kill": "Kalphite Queen"
+  },
+  {
+   "task": "Complete a lap of the Pollnivneach agility course.",
+   "check": "p1198:28",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Slay a Dust Devil in the desert cave with a Slayer helmet equipped.",
+   "check": "p1198:29",
+   "kill": "Dust Devil",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 65,
+     "boostable": true
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 10,
+     "boostable": false
+    },
+    {
+     "skill": "CRAFTING",
+     "level": 55,
+     "boostable": true
+    }
+   ],
+   "quests": [
+    "Cabin Fever",
+    "Ironman accounts"
+   ]
+  },
+  {
+   "task": "Activate Ancient Magicks at the altar in the Jaldraocht Pyramid.",
+   "check": "p1198:30",
+   "quests": [
+    "Desert Treasure I"
+   ]
+  },
+  {
+   "task": "Defeat a Locust Rider with Keris.",
+   "check": "p1198:31",
+   "kill": "Locust Rider",
+   "skills": [
+    {
+     "skill": "ATTACK",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Contact!"
+   ]
+  },
+  {
+   "task": "Burn some yew logs on the Nardah Mayor's balcony.",
+   "check": "p1199:0",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Create a Mithril Platebody in Nardah.",
+   "check": "p1199:1",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_DESERT_MEDIUM": [
+  {
+   "task": "Climb to the summit of the Agility Pyramid.",
+   "check": "p1198:12",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Slay a desert lizard.",
+   "check": "p1198:13",
+   "kill": "Desert lizard",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 22,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch an Orange Salamander.",
+   "check": "p1198:14",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 47,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Steal a feather from the Desert Phoenix.",
+   "check": "p1198:15",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 25,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Travel to Uzer via Magic Carpet.",
+   "check": "p1198:16",
+   "quests": [
+    "The Golem"
+   ]
+  },
+  {
+   "task": "Travel to the Desert via Eagle.",
+   "check": "p1198:17",
+   "quests": [
+    "Eagles' Peak"
+   ]
+  },
+  {
+   "task": "Pray at the Elidinis statuette in Nardah",
+   "check": "p1198:18",
+   "quests": [
+    "Spirits of the Elid"
+   ]
+  },
+  {
+   "task": "Create a combat potion in the desert.",
+   "check": "p1198:19",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 36,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Teleport to Enakhra's Temple with the Camulet.",
+   "check": "p1198:20",
+   "quests": [
+    "Enakhra's Lament"
+   ]
+  },
+  {
+   "task": "Visit the Genie.",
+   "check": "p1198:21"
+  },
+  {
+   "task": "Teleport to Pollnivneach with a redirected teleport to house tablet.",
+   "check": "p1198:22",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop some Teak Logs near Uzer.",
+   "check": "p1198:23",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 35,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FALADOR_EASY": [
+  {
+   "task": "Find out what your family crest is from Sir Renitee",
+   "check": "p1186:0",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 16,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Climb over the western Falador wall.",
+   "check": "p1186:1",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Browse Sarah's farm shop.",
+   "check": "p1186:2"
+  },
+  {
+   "task": "Get a Haircut or a Shave from the Falador Hairdresser.",
+   "check": "p1186:3"
+  },
+  {
+   "task": "Fill a bucket from the pump north of Falador west bank.",
+   "check": "p1186:4"
+  },
+  {
+   "task": "Kill a duck in Falador Park.",
+   "check": "p1186:5",
+   "kill": "Duck"
+  },
+  {
+   "task": "Make a mind tiara.",
+   "check": "p1186:6"
+  },
+  {
+   "task": "Take the boat to Entrana.",
+   "check": "p1186:7"
+  },
+  {
+   "task": "Repair a broken strut in the Motherlode Mine.",
+   "check": "p1186:8"
+  },
+  {
+   "task": "Claim a security book from the Security guard at Port Sarim jail.",
+   "check": "p1186:9"
+  },
+  {
+   "task": "Smith some Blurite Limbs on Doric's anvil.",
+   "check": "p1186:10",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 10,
+     "boostable": false
+    },
+    {
+     "skill": "SMITHING",
+     "level": 13,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Knight's Sword",
+    "Doric's Quest"
+   ]
+  }
+ ],
+ "DIARY_FALADOR_ELITE": [
+  {
+   "task": "Craft 252 Air Runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1187:5",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 88,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Purchase a White 2h Sword from Sir Vyvin.",
+   "check": "p1187:6",
+   "quests": [
+    "Wanted!"
+   ]
+  },
+  {
+   "task": "Find at least 3 magic roots at once when digging up your magic tree in Falador.",
+   "check": "p1187:7",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 91,
+     "boostable": false
+    },
+    {
+     "skill": "WOODCUTTING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Perform a skillcape or quest cape emote at the top of Falador Castle.",
+   "check": "p1187:8"
+  },
+  {
+   "task": "Jump over the strange floor in Taverley dungeon.",
+   "check": "p1187:9",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 80,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Mix a Saradomin brew in Falador east bank.",
+   "check": "p1187:10",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 81,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FALADOR_HARD": [
+  {
+   "task": "Craft 140 Mind runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1186:26",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 56,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Change your family crest to the Saradomin symbol.",
+   "check": "p1186:27",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "CONSTRUCTION",
+     "level": 16,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Kill the Giant Mole beneath Falador Park.",
+   "check": "p1186:28",
+   "kill": "Giant Mole"
+  },
+  {
+   "task": "Kill a Skeletal Wyvern in the Asgarnia Ice Dungeon.",
+   "check": "p1186:29",
+   "kill": "Skeletal Wyvern",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 72,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Falador rooftop agility course.",
+   "check": "p1186:30",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 50,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Enter the mining guild while wearing a Prospector helmet.",
+   "check": "p1186:31",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill the Blue Dragon under the Heroes' Guild.",
+   "check": "p1187:0",
+   "kill": "Blue Dragon",
+   "quests": [
+    "Heroes' Quest"
+   ]
+  },
+  {
+   "task": "Crack a wall safe within Rogues' Den.",
+   "check": "p1187:1",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Recharge your prayer in the Port Sarim church while wearing full Proselyte.",
+   "check": "p1187:2",
+   "skills": [
+    {
+     "skill": "DEFENCE",
+     "level": 30,
+     "boostable": false
+    },
+    {
+     "skill": "PRAYER",
+     "level": 20,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Slug Menace"
+   ]
+  },
+  {
+   "task": "Enter the Warriors' Guild.",
+   "check": "p1187:3"
+  },
+  {
+   "task": "Equip a dwarven helmet within the dwarven mines.",
+   "check": "p1187:4",
+   "skills": [
+    {
+     "skill": "DEFENCE",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Grim Tales"
+   ]
+  }
+ ],
+ "DIARY_FALADOR_MEDIUM": [
+  {
+   "task": "Light a Bullseye lantern at the Chemist's in Rimmington.",
+   "check": "p1186:11",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 49,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Telegrab some Wine of Zamorak at the Chaos Temple by the Wilderness.",
+   "check": "p1186:12",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 33,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Unlock the Crystal chest in Taverley.",
+   "check": "p1186:13"
+  },
+  {
+   "task": "Place a Scarecrow in the Falador farm flower patch.",
+   "check": "p1186:14",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 23,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Mogre at Mudskipper Point.",
+   "check": "p1186:15",
+   "kill": "Mogre",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 32,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Skippy and the Mogres"
+   ]
+  },
+  {
+   "task": "Visit the Port Sarim Rat Pits.",
+   "check": "p1186:16",
+   "quests": [
+    "Ratcatchers"
+   ]
+  },
+  {
+   "task": "Grapple up and then jump off the north Falador wall.",
+   "check": "p1186:17",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 11,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 37,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 19,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pickpocket a Falador guard.",
+   "check": "p1186:18",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pray at the Altar of Guthix in Taverley whilst wearing full Initiate.",
+   "check": "p1186:20",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 10,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 20,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Recruitment Drive"
+   ]
+  },
+  {
+   "task": "Mine some Gold ore at the Crafting Guild.",
+   "check": "p1186:21",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 40,
+     "boostable": false
+    },
+    {
+     "skill": "MINING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Squeeze through the crevice in the Dwarven mines.",
+   "check": "p1186:22",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop and burn some Willow logs in Taverley.",
+   "check": "p1186:23",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 30,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft a fruit basket on the Falador Farm loom.",
+   "check": "p1186:24",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 36,
+     "boostable": false
+    },
+    {
+     "skill": "FARMING",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Teleport to Falador.",
+   "check": "p1186:25",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 37,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FREMENNIK_EASY": [
+  {
+   "task": "Catch a Cerulean twitch.",
+   "check": "p1184:1",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 11,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Change your boots at Yrsa's Shoe Store.",
+   "check": "p1184:2",
+   "quests": [
+    "The Fremennik Trials"
+   ]
+  },
+  {
+   "task": "Kill 5 Rock crabs.",
+   "check": "p1184:3",
+   "kill": "Rock crab",
+   "kills": 5
+  },
+  {
+   "task": "Craft a tiara from scratch in Rellekka.",
+   "check": "p1184:4",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 23,
+     "boostable": false
+    },
+    {
+     "skill": "MINING",
+     "level": 20,
+     "boostable": false
+    },
+    {
+     "skill": "SMITHING",
+     "level": 20,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials"
+   ]
+  },
+  {
+   "task": "Browse the Stonemasons shop.",
+   "check": "p1184:5"
+  },
+  {
+   "task": "Collect 5 Snape grass on Waterbirth Island.",
+   "check": "p1184:6"
+  },
+  {
+   "task": "Steal from the Keldagrim crafting or baker's stall.",
+   "check": "p1184:7",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Fill a bucket with water at the Rellekka well.",
+   "check": "p1184:8"
+  },
+  {
+   "task": "Enter the Troll Stronghold.",
+   "check": "p1184:9"
+  },
+  {
+   "task": "Chop and burn some oak logs in the Fremennik Province.",
+   "check": "p1184:10",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 15,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FREMENNIK_ELITE": [
+  {
+   "task": "Kill each of the Dagannoth Kings.",
+   "check": "p1184:31",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 85,
+     "boostable": true
+    }
+   ]
+  },
+  {
+   "task": "Craft 56 astral runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1185:0",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 82,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lunar Diplomacy"
+   ]
+  },
+  {
+   "task": "Create a dragonstone amulet in the Neitiznot furnace.",
+   "check": "p1185:1",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 80,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Rellekka agility course.",
+   "check": "p1185:2",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 80,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill the generals of Armadyl, Bandos, Saradomin and Zamorak in the God Wars Dungeon.",
+   "check": "p1185:3",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "HITPOINTS",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Slay a Spiritual mage within the Godwars Dungeon.",
+   "check": "p1185:4",
+   "kill": "Spiritual mage",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 83,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FREMENNIK_HARD": [
+  {
+   "task": "Teleport to Trollheim.",
+   "check": "p1184:21",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 61,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Eadgar's Ruse"
+   ]
+  },
+  {
+   "task": "Catch a Sabre-toothed Kyatt.",
+   "check": "p1184:23",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 55,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Mix a super defence potion in the Fremennik Province.",
+   "check": "p1184:24",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 66,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Steal from the Keldagrim Gem Stall.",
+   "check": "p1184:25",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft a Neitiznot shield on Neitiznot.",
+   "check": "p1184:26",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 56,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Fremennik Isles"
+   ]
+  },
+  {
+   "task": "Mine 5 Adamantite ores on Jatizso.",
+   "check": "p1184:27",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Obtain 100% support from your kingdom subjects.",
+   "check": "p1184:28",
+   "quests": [
+    "Throne of Miscellania"
+   ]
+  },
+  {
+   "task": "Teleport to Waterbirth Island.",
+   "check": "p1184:29",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 72,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lunar Diplomacy"
+   ]
+  },
+  {
+   "task": "Obtain the Blast Furnace Foreman's permission to use the Blast Furnace for free.",
+   "check": "p1184:30",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_FREMENNIK_MEDIUM": [
+  {
+   "task": "Slay a Brine rat.",
+   "check": "p1184:11",
+   "kill": "Brine rat",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 47,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Olaf's Quest"
+   ]
+  },
+  {
+   "task": "Travel to the Snowy Hunter Area via Eagle.",
+   "check": "p1184:12",
+   "quests": [
+    "Eagles' Peak"
+   ]
+  },
+  {
+   "task": "Mine some coal in Rellekka.",
+   "check": "p1184:13",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 30,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials"
+   ]
+  },
+  {
+   "task": "Steal from the Rellekka Fish stalls.",
+   "check": "p1184:14",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 42,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials"
+   ]
+  },
+  {
+   "task": "Travel to Miscellania by Fairy ring.",
+   "check": "p1184:15",
+   "quests": [
+    "The Fremennik Trials",
+    "Fairytale II - Cure a Queen"
+   ]
+  },
+  {
+   "task": "Catch a Snowy knight.",
+   "check": "p1184:17",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pick up your Pet Rock from your POH Menagerie.",
+   "check": "p1184:18",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 37,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials"
+   ]
+  },
+  {
+   "task": "Visit the Lighthouse from Waterbirth island.",
+   "check": "p1184:19",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 43,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 85,
+     "boostable": true
+    }
+   ],
+   "quests": [
+    "Horror from the Deep"
+   ]
+  },
+  {
+   "task": "Mine some gold at the Arzinian mine.",
+   "check": "p1184:20",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 40,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 30,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Between a Rock..."
+   ]
+  }
+ ],
+ "DIARY_KANDARIN_EASY": [
+  {
+   "task": "Catch a Mackerel at Catherby.",
+   "check": "p1178:1",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 16,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Buy a candle from the Chandler in Catherby.",
+   "check": "p1178:2"
+  },
+  {
+   "task": "Collect five Flax from the Seers' flax fields.",
+   "check": "p1178:3"
+  },
+  {
+   "task": "Play the Organ in Seers' church.",
+   "check": "p1178:4"
+  },
+  {
+   "task": "Plant some Jute seeds in the patch north of McGrubor's Wood.",
+   "check": "p1178:5",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 13,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have Galahad make you a cup of tea.",
+   "check": "p1178:6"
+  },
+  {
+   "task": "Defeat one of each elemental in the workshop.",
+   "check": "p1178:7"
+  },
+  {
+   "task": "Get a pet fish from Harry in Catherby.",
+   "check": "p1178:8"
+  },
+  {
+   "task": "Buy a Stew from the Seers' pub.",
+   "check": "p1178:9"
+  },
+  {
+   "task": "Speak to Sherlock.",
+   "check": "p1178:10"
+  },
+  {
+   "task": "Cross the Coal truck log shortcut.",
+   "check": "p1178:11",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KANDARIN_ELITE": [
+  {
+   "task": "Read the Blackboard at Barbarian Assault after reaching level 5 in every role.",
+   "check": "p1179:5"
+  },
+  {
+   "task": "Pick some Dwarf weed from the herb patch at Catherby.",
+   "check": "p1179:6",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 79,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Fish and Cook 5 Sharks in Catherby using the Cooking gauntlets.",
+   "check": "p1179:7",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 76,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 80,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Family Crest"
+   ]
+  },
+  {
+   "task": "Mix a Stamina Mix on top of the Seers' Village bank.",
+   "check": "p1179:8",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 86,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith a Rune Hasta at Otto's Grotto.",
+   "check": "p1179:9",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Construct a Pyre ship from Magic Logs.",
+   "check": "p1179:10",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 85,
+     "boostable": false
+    },
+    {
+     "skill": "CRAFTING",
+     "level": 85,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Teleport to Catherby.",
+   "check": "p1179:11",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 87,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lunar Diplomacy"
+   ]
+  }
+ ],
+ "DIARY_KANDARIN_HARD": [
+  {
+   "task": "Catch a Leaping Sturgeon.",
+   "check": "p1178:26",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 45,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Seers' Village agility course.",
+   "check": "p1178:27",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Create a Yew Longbow from scratch around Seers' Village.",
+   "check": "p1178:28",
+   "skills": [
+    {
+     "skill": "FLETCHING",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "WOODCUTTING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the Seers' Village courthouse with piety turned on.",
+   "check": "p1178:29",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 70,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "King's Ransom",
+    "Knight Waves Training Grounds"
+   ]
+  },
+  {
+   "task": "Charge a Water Orb.",
+   "check": "p1178:30",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 56,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Burn some Maple logs with a bow in Seers' Village.",
+   "check": "p1178:31",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 65,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Shadow Hound in the Shadow dungeon.",
+   "check": "p1179:0",
+   "kill": "Shadow Hound",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 53,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Mithril Dragon.",
+   "check": "p1179:1",
+   "kill": "Mithril Dragon"
+  },
+  {
+   "task": "Purchase and equip a granite body from Barbarian Assault.",
+   "check": "p1179:2",
+   "skills": [
+    {
+     "skill": "STRENGTH",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have the Seers' estate agent decorate your house with Fancy Stone.",
+   "check": "p1179:3",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith an Adamant spear at Otto's Grotto.",
+   "check": "p1179:4",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KANDARIN_MEDIUM": [
+  {
+   "task": "Complete a lap of the Barbarian agility course.",
+   "check": "p1178:12",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 35,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Alfred Grimhand's Barcrawl"
+   ]
+  },
+  {
+   "task": "Create a Super Antipoison potion from scratch in the Seers/Catherby Area.",
+   "check": "p1178:13",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 48,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the Ranging guild.",
+   "check": "p1178:14",
+   "skills": [
+    {
+     "skill": "RANGED",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Use the grapple shortcut to get from the water obelisk to Catherby shore.",
+   "check": "p1178:15",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 36,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 22,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 39,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch and cook a Bass in Catherby.",
+   "check": "p1178:16",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 46,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 43,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Teleport to Camelot.",
+   "check": "p1178:17",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "String a Maple shortbow in Seers' Village bank.",
+   "check": "p1178:18",
+   "skills": [
+    {
+     "skill": "FLETCHING",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pick some Limpwurt root from the farming patch in Catherby.",
+   "check": "p1178:19",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 26,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Create a Mind helmet.",
+   "check": "p1178:20",
+   "quests": [
+    "Elemental Workshop II"
+   ]
+  },
+  {
+   "task": "Kill a Fire Giant inside Baxtorian Waterfall.",
+   "check": "p1178:21",
+   "kill": "Fire Giant"
+  },
+  {
+   "task": "Complete a wave of Barbarian Assault.",
+   "check": "p1178:22"
+  },
+  {
+   "task": "Steal from the chest in Hemenster.",
+   "check": "p1178:23",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 47,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Travel to McGrubor's Wood by Fairy Ring.",
+   "check": "p1178:24"
+  },
+  {
+   "task": "Mine some coal near the coal trucks.",
+   "check": "p1178:25",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KARAMJA_EASY": [
+  {
+   "task": "Pick 5 bananas from the plantation located east of the volcano.",
+   "check": "b3566>4"
+  },
+  {
+   "task": "Use the rope swing to travel to the Moss Giant Island north-west of Karamja.",
+   "check": "b3567!=0",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 10,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Mine some gold from the rocks on the north-west peninsula of Karamja.",
+   "check": "b3568!=0",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Travel to Port Sarim via the dock, east of Musa Point.",
+   "check": "b3569!=0"
+  },
+  {
+   "task": "Travel to Ardougne via the port near Brimhaven.",
+   "check": "b3570!=0"
+  },
+  {
+   "task": "Explore Cairn Island to the west of Karamja.",
+   "check": "b3571!=0",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Use the Fishing spots north of the banana plantation.",
+   "check": "b3572!=0"
+  },
+  {
+   "task": "Collect 5 seaweed from anywhere on Karamja.",
+   "check": "b3573>4"
+  },
+  {
+   "task": "Attempt the TzHaar Fight Pits or Fight Cave.",
+   "check": "b3574!=0"
+  },
+  {
+   "task": "Kill a jogre in the Pothole dungeon.",
+   "check": "b3575!=0",
+   "kill": "Jogre"
+  }
+ ],
+ "DIARY_KARAMJA_ELITE": [
+  {
+   "task": "Craft 56 Nature runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1200:1",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 91,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Equip a Fire Cape or Infernal Cape in Mor Ul Rek.",
+   "check": "p1200:2"
+  },
+  {
+   "task": "Check the health of a palm tree in Brimhaven.",
+   "check": "p1200:3",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Create an antivenom potion whilst standing in the horse shoe mine.",
+   "check": "p1200:4",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 87,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Check the health of your Calquat tree patch.",
+   "check": "p1200:5",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 72,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KARAMJA_HARD": [
+  {
+   "task": "Become the Champion of the Fight Pits.",
+   "check": "b3600!=0"
+  },
+  {
+   "task": "Kill a Ket-Zek in the Fight Caves.",
+   "check": "b3601!=0",
+   "kill": "Ket-Zek"
+  },
+  {
+   "task": "Eat an oomlie wrap.",
+   "check": "b3602!=0",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft some nature runes from Essence.",
+   "check": "b3603!=0",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 44,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cook a karambwan thoroughly.",
+   "check": "b3604!=0",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 30,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Tai Bwo Wannai Trio",
+    "Tinsay"
+   ]
+  },
+  {
+   "task": "Kill a deathwing in the dungeon under the Kharazi Jungle.",
+   "check": "b3605!=0",
+   "kill": "Death wing",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "THIEVING",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "MINING",
+     "level": 52,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Legends' Quest"
+   ]
+  },
+  {
+   "task": "Use the crossbow shortcut south of the volcano.",
+   "check": "b3606!=0",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 53,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 21,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Collect 5 palm leaves.",
+   "check": "b3607>4",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 79,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Legends' Quest"
+   ]
+  },
+  {
+   "task": "Be assigned a Slayer task by the Slayer Master in Shilo Village.",
+   "check": "b3608!=0",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Shilo Village"
+   ]
+  },
+  {
+   "task": "Kill a metal dragon in Brimhaven Dungeon.",
+   "check": "b3609!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 10,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KARAMJA_MEDIUM": [
+  {
+   "task": "Claim a ticket from the Agility Arena in Brimhaven.",
+   "check": "b3579!=0",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Discover hidden wall in the dungeon below the volcano.",
+   "check": "b3580!=0"
+  },
+  {
+   "task": "Visit the Isle of Crandor via the dungeon below the volcano.",
+   "check": "b3581!=0"
+  },
+  {
+   "task": "Use Vigroy and Hajedy's cart service.",
+   "check": "b3582!=0",
+   "quests": [
+    "Shilo Village"
+   ]
+  },
+  {
+   "task": "Earn 100% favour in the village of Tai Bwo Wannai.",
+   "check": "b3583!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 10,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Jungle Potion"
+   ]
+  },
+  {
+   "task": "Cook a spider on a stick.",
+   "check": "b3584!=0",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 16,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Charter the Lady of the Waves from Cairn Isle to Port Khazard.",
+   "check": "b3596!=0",
+   "quests": [
+    "Shilo Village"
+   ]
+  },
+  {
+   "task": "Cut a log from a teak tree.",
+   "check": "b3586!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 35,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 79,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Jungle Potion"
+   ]
+  },
+  {
+   "task": "Cut a log from a mahogany tree.",
+   "check": "b3587!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 79,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Jungle Potion"
+   ]
+  },
+  {
+   "task": "Catch a karambwan.",
+   "check": "b3588!=0",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 65,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Tai Bwo Wannai Trio"
+   ]
+  },
+  {
+   "task": "Exchange gems for a machete.",
+   "check": "b3589!=0",
+   "quests": [
+    "Jungle Potion"
+   ]
+  },
+  {
+   "task": "Use the gnome glider to travel to Karamja.",
+   "check": "b3590!=0",
+   "quests": [
+    "The Grand Tree"
+   ]
+  },
+  {
+   "task": "Grow a healthy fruit tree in the patch near Brimhaven.",
+   "check": "b3591!=0",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 27,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Trap a horned graahk.",
+   "check": "b3592!=0",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 41,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop the vines to gain deeper access to Brimhaven Dungeon.",
+   "check": "b3593!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 10,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cross the lava using the stepping stones within Brimhaven Dungeon.",
+   "check": "b3594!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 10,
+     "boostable": false
+    },
+    {
+     "skill": "AGILITY",
+     "level": 12,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Climb the stairs within Brimhaven Dungeon.",
+   "check": "b3595!=0",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 10,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Charter a ship from the shipyard in the far east of Karamja.",
+   "check": "b3597!=0",
+   "quests": [
+    "The Grand Tree"
+   ]
+  },
+  {
+   "task": "Mine a red topaz from a gem rock.",
+   "check": "b3585!=0",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KOUREND_AND_KEBOS_EASY": [
+  {
+   "task": "Mine some Iron at the Mount Karuulm mine.",
+   "check": "p2085:1",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Sandcrab.",
+   "check": "p2085:2",
+   "kill": "Sand Crab"
+  },
+  {
+   "task": "Hand in a book at the Arceuus Library.",
+   "check": "p2085:3"
+  },
+  {
+   "task": "Steal from a Hosidius Food Stall.",
+   "check": "p2085:4",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 25,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Browse the Warrens General Store.",
+   "check": "p2085:5"
+  },
+  {
+   "task": "Take a boat to Land's End.",
+   "check": "p2085:6"
+  },
+  {
+   "task": "Pray at the Altar in Kourend Castle",
+   "check": "p2085:7"
+  },
+  {
+   "task": "Dig up some Saltpetre.",
+   "check": "p2085:8"
+  },
+  {
+   "task": "Enter your Player Owned House from Hosidius.",
+   "check": "p2085:9",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 25,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Do a lap of either tier of the Shayzien Agility Course.",
+   "check": "p2085:10"
+  },
+  {
+   "task": "Create a Strength potion in the Lovakengj Pub.",
+   "check": "p2085:11",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 12,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Druidic Ritual"
+   ]
+  },
+  {
+   "task": "Fish a Trout from the River Molch.",
+   "check": "p2085:12",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KOUREND_AND_KEBOS_ELITE": [
+  {
+   "task": "Craft one or more Blood runes from Dark essence.",
+   "check": "p2086:4",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 77,
+     "boostable": false
+    },
+    {
+     "skill": "MINING",
+     "level": 38,
+     "boostable": false
+    },
+    {
+     "skill": "CRAFTING",
+     "level": 38,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop some Redwood logs.",
+   "check": "p2086:5",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Defeat Skotizo in the Catacombs of Kourend.",
+   "check": "p2086:6",
+   "kill": "Skotizo"
+  },
+  {
+   "task": "Catch an Anglerfish and cook it whilst in Great Kourend.",
+   "check": "p2086:7",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 82,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 84,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Hydra in the Karuulm Slayer Dungeon.",
+   "check": "p2086:8",
+   "kill": "Hydra",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 95,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Create an Ape Atoll teleport tablet.",
+   "check": "p2086:9",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a Raid in the Chambers of Xeric.",
+   "check": "p2086:10"
+  },
+  {
+   "task": "Create your own Battlestaff from scratch within the Farming Guild.",
+   "check": "p2086:11",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 85,
+     "boostable": false
+    },
+    {
+     "skill": "FLETCHING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_KOUREND_AND_KEBOS_HARD": [
+  {
+   "task": "Enter the Woodcutting Guild.",
+   "check": "p2085:26",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smelt an Adamantite bar in The Forsaken Tower.",
+   "check": "p2085:27",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 70,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Forsaken Tower"
+   ]
+  },
+  {
+   "task": "Kill a Lizardman Shaman in the Lizardman Temple.",
+   "check": "p2085:28",
+   "kill": "Lizardman shaman"
+  },
+  {
+   "task": "Mine some Lovakite.",
+   "check": "p2085:29",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 65,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Plant some Logavano seeds at the Tithe Farm.",
+   "check": "p2085:31",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 74,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Zombie in the Shayzien Crypts.",
+   "check": "p2085:30",
+   "kill": "Zombie"
+  },
+  {
+   "task": "Teleport to Xeric's Heart using Xeric's Talisman.",
+   "check": "p2086:0"
+  },
+  {
+   "task": "Deliver an artefact to Captain Khaled.",
+   "check": "p2086:1",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 49,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Wyrm in the Karuulm Slayer Dungeon.",
+   "check": "p2086:2",
+   "kill": "Wyrm",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 62,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cast Monster Examine on a Troll south of Mount Quidamortem.",
+   "check": "p2086:3",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 66,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Dream Mentor"
+   ]
+  }
+ ],
+ "DIARY_KOUREND_AND_KEBOS_MEDIUM": [
+  {
+   "task": "Travel to the Fairy Ring south of Mount Karuulm.",
+   "check": "p2085:25"
+  },
+  {
+   "task": "Kill a Lizardman.",
+   "check": "p2085:13",
+   "kill": "Lizardman"
+  },
+  {
+   "task": "Use Kharedst's memoirs to teleport to all five cities in Great Kourend.",
+   "check": "p2085:14",
+   "quests": [
+    "The Depths of Despair",
+    "The Queen of Thieves",
+    "Tale of the Righteous",
+    "The Forsaken Tower",
+    "The Ascent of Arceuus"
+   ]
+  },
+  {
+   "task": "Mine some Volcanic Sulphur.",
+   "check": "p2085:15",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the Farming Guild.",
+   "check": "p2085:21",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Switch to the Necromancy Spellbook at Tyss.",
+   "check": "p2085:16"
+  },
+  {
+   "task": "Repair a Piscarilius crane.",
+   "check": "p2085:17",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 30,
+     "boostable": false
+    },
+    {
+     "skill": "CONSTRUCTION",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Deliver some intelligence to Captain Ginea.",
+   "check": "p2085:18"
+  },
+  {
+   "task": "Catch a Bluegill on Molch Island.",
+   "check": "p2085:19",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 43,
+     "boostable": false
+    },
+    {
+     "skill": "HUNTER",
+     "level": 35,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Use the boulder leap shortcut in the Arceuus essence mine.",
+   "check": "p2085:22",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 49,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Subdue the Wintertodt",
+   "check": "p2085:20",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch a Chinchompa in the Kourend Woodland.",
+   "check": "p2085:23",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 53,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Eagles' Peak"
+   ]
+  },
+  {
+   "task": "Chop some Mahogany logs north of the Farming Guild.",
+   "check": "p2085:24",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_LUMBRIDGE_AND_DRAYNOR_EASY": [
+  {
+   "task": "Complete a lap of the Draynor Village agility course.",
+   "check": "p1194:1"
+  },
+  {
+   "task": "Slay a Cave bug beneath Lumbridge Swamp.",
+   "check": "p1194:2",
+   "kill": "Cave bug",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 7,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have Sedridor teleport you to the Rune essence mine.",
+   "check": "p1194:3",
+   "quests": [
+    "Rune Mysteries"
+   ]
+  },
+  {
+   "task": "Craft some water runes from Essence.",
+   "check": "p1194:4",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Learn your age from Hans in Lumbridge.",
+   "check": "p1194:5"
+  },
+  {
+   "task": "Pickpocket a man or woman in Lumbridge.",
+   "check": "p1194:6"
+  },
+  {
+   "task": "Chop and burn some oak logs in Lumbridge.",
+   "check": "p1194:7",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 15,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Zombie in Draynor Sewers.",
+   "check": "p1194:8",
+   "kill": "Zombie"
+  },
+  {
+   "task": "Catch some Anchovies in Al Kharid.",
+   "check": "p1194:9",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Bake some Bread on the Lumbridge kitchen range.",
+   "check": "p1194:10",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 34,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Cook's Assistant"
+   ]
+  },
+  {
+   "task": "Mine some Iron ore at the Al Kharid mine.",
+   "check": "p1194:11",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the H.A.M. Hideout.",
+   "check": "p1194:12"
+  }
+ ],
+ "DIARY_LUMBRIDGE_AND_DRAYNOR_ELITE": [
+  {
+   "task": "Steal from a Dorgesh-Kaan rich chest.",
+   "check": "p1195:4",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 78,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Death to the Dorgeshuun"
+   ]
+  },
+  {
+   "task": "Grapple across a pylon on the Dorgesh-Kaan Agility Course.",
+   "check": "p1195:5",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 70,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Death to the Dorgeshuun"
+   ]
+  },
+  {
+   "task": "Chop some magic logs at the Mage Training Arena.",
+   "check": "p1195:6",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith an Adamant platebody down Draynor sewer.",
+   "check": "p1195:7",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 88,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft 140 or more Water runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1195:8",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 76,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Perform the Quest cape emote in the Wise Old Man's house.",
+   "check": "p1195:9"
+  }
+ ],
+ "DIARY_LUMBRIDGE_AND_DRAYNOR_HARD": [
+  {
+   "task": "Cast Bones to Peaches in Al Kharid palace.",
+   "check": "p1194:25",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Squeeze past the jutting wall on your way to the cosmic altar.",
+   "check": "p1194:26",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 46,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lost City"
+   ]
+  },
+  {
+   "task": "Craft 56 Cosmic runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1194:27",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 59,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lost City"
+   ]
+  },
+  {
+   "task": "Travel from Lumbridge to Edgeville on a Waka Canoe.",
+   "check": "p1194:28",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 57,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Collect at least 100 Tears of Guthix in one visit.",
+   "check": "p1194:29",
+   "quests": [
+    "Tears of Guthix"
+   ]
+  },
+  {
+   "task": "Take the train from Dorgesh-Kaan to Keldagrim.",
+   "check": "p1194:30",
+   "quests": [
+    "Another Slice of H.A.M."
+   ]
+  },
+  {
+   "task": "Purchase some Barrows gloves from the Lumbridge bank chest.",
+   "check": "p1194:31",
+   "quests": [
+    "Recipe for Disaster"
+   ]
+  },
+  {
+   "task": "Pick some Belladonna from the farming patch at Draynor Manor.",
+   "check": "p1195:0",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 63,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Light your mining helmet in the Lumbridge castle basement.",
+   "check": "p1195:1",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 65,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Recharge your prayer at Emir's Arena with Smite activated.",
+   "check": "p1195:2",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 52,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft, string and enchant an Amulet of Power in Lumbridge.",
+   "check": "p1195:3",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "MAGIC",
+     "level": 57,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_LUMBRIDGE_AND_DRAYNOR_MEDIUM": [
+  {
+   "task": "Complete a lap of the Al Kharid agility course.",
+   "check": "p1194:13",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Grapple across the River Lum.",
+   "check": "p1194:14",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 8,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 19,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 37,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Purchase an upgraded device from Ava.",
+   "check": "p1194:15",
+   "skills": [
+    {
+     "skill": "RANGED",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Animal Magnetism"
+   ]
+  },
+  {
+   "task": "Travel to the Wizards' Tower by Fairy ring.",
+   "check": "p1194:16"
+  },
+  {
+   "task": "Cast the Teleport to Lumbridge spell.",
+   "check": "p1194:17",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 31,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch some Salmon in Lumbridge.",
+   "check": "p1194:18",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft a coif in the Lumbridge cow pen.",
+   "check": "p1194:19",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 38,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop some willow logs in Draynor Village.",
+   "check": "p1194:20",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pickpocket Martin the Master Gardener.",
+   "check": "p1194:21",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 38,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Get a slayer task from Chaeldar.",
+   "check": "p1194:22",
+   "quests": [
+    "Lost City"
+   ]
+  },
+  {
+   "task": "Catch an Essence or Eclectic impling in Puro-Puro.",
+   "check": "p1194:23",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Craft some Lava runes at the fire altar in Al Kharid.",
+   "check": "p1194:24",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 23,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_MORYTANIA_EASY": [
+  {
+   "task": "Craft any Snelm from scratch in Morytania.",
+   "check": "p1180:1",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cook a thin Snail on the Port Phasmatys range.",
+   "check": "p1180:2",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 12,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Get a slayer task from the Slayer Master in Canifis.",
+   "check": "p1180:3"
+  },
+  {
+   "task": "Kill a Banshee in the Slayer Tower.",
+   "check": "p1180:4",
+   "kill": "Banshee",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have Sbott in Canifis tan something for you.",
+   "check": "p1180:5"
+  },
+  {
+   "task": "Enter Mort Myre Swamp.",
+   "check": "p1180:6"
+  },
+  {
+   "task": "Kill a Ghoul.",
+   "check": "p1180:7",
+   "kill": "Ghoul"
+  },
+  {
+   "task": "Place a Scarecrow in the Morytania flower patch.",
+   "check": "p1180:8",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 23,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Offer some bonemeal at the Ectofuntus.",
+   "check": "p1180:9"
+  },
+  {
+   "task": "Kill a werewolf in its human form using the Wolfbane Dagger.",
+   "check": "p1180:10"
+  },
+  {
+   "task": "Restore your prayer points at the nature altar.",
+   "check": "p1180:11",
+   "quests": [
+    "Nature Spirit"
+   ]
+  }
+ ],
+ "DIARY_MORYTANIA_ELITE": [
+  {
+   "task": "Catch a shark in Burgh de Rott with your bare hands.",
+   "check": "p1181:3",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 96,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 76,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "In Aid of the Myreque"
+   ]
+  },
+  {
+   "task": "Cremate any Shade remains on a Magic or Redwood pyre.",
+   "check": "p1181:4",
+   "skills": [
+    {
+     "skill": "FIREMAKING",
+     "level": 80,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Shades of Mort'ton"
+   ]
+  },
+  {
+   "task": "Fertilize the Morytania herb patch using Lunar Magic.",
+   "check": "p1181:5",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 83,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lunar Diplomacy"
+   ]
+  },
+  {
+   "task": "Craft a Black dragonhide body in Canifis bank.",
+   "check": "p1181:6",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 84,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill an Abyssal demon in the Slayer Tower.",
+   "check": "p1181:7",
+   "kill": "Abyssal demon",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 85,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Loot the Barrows chest while wearing any complete barrows set.",
+   "check": "p1181:8",
+   "skills": [
+    {
+     "skill": "DEFENCE",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "ATTACK",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "MAGIC",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_MORYTANIA_HARD": [
+  {
+   "task": "Enter the Kharyrll Portal in your POH.",
+   "check": "p1180:23",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 66,
+     "boostable": false
+    },
+    {
+     "skill": "CONSTRUCTION",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Desert Treasure I"
+   ]
+  },
+  {
+   "task": "Climb up the advanced spike chain within Slayer Tower.",
+   "check": "p1180:24",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 71,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Harvest some Watermelon from the Allotment patch on Harmony Island.",
+   "check": "p1180:25",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 47,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop and burn some mahogany logs on Mos Le'Harmless.",
+   "check": "p1180:26",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Cabin Fever"
+   ]
+  },
+  {
+   "task": "Complete a temple trek with a hard companion.",
+   "check": "p1180:27",
+   "quests": [
+    "In Aid of the Myreque"
+   ]
+  },
+  {
+   "task": "Kill a Cave Horror.",
+   "check": "p1180:28",
+   "kill": "Cave horror",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 58,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Cabin Fever"
+   ]
+  },
+  {
+   "task": "Harvest some Bittercap Mushrooms from the patch in Canifis.",
+   "check": "p1180:29",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 53,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pray at the Altar of Nature with Piety activated.",
+   "check": "p1180:30",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 70,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 70,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Nature Spirit",
+    "Knight Waves Training Grounds",
+    "King's Ransom"
+   ]
+  },
+  {
+   "task": "Use the shortcut to get to the bridge over the Salve.",
+   "check": "p1181:1",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 65,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Mine some Mithril ore in the Abandoned Mine.",
+   "check": "p1181:2",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 55,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Haunted Mine"
+   ]
+  }
+ ],
+ "DIARY_MORYTANIA_MEDIUM": [
+  {
+   "task": "Catch a swamp lizard.",
+   "check": "p1180:12",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 29,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Canifis agility course.",
+   "check": "p1180:13",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Obtain some Bark from a Hollow tree.",
+   "check": "p1180:14",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 45,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Travel to Dragontooth Isle.",
+   "check": "p1180:15"
+  },
+  {
+   "task": "Kill a Terror Dog.",
+   "check": "p1180:16",
+   "kill": "Terror dog",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 40,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Lair of Tarn Razorlor"
+   ]
+  },
+  {
+   "task": "Complete a game of trouble brewing.",
+   "check": "p1180:17",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 40,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Board the Swampy boat at the Hollows.",
+   "check": "p1180:18"
+  },
+  {
+   "task": "Make a batch of cannonballs at the Port Phasmatys furnace.",
+   "check": "p1180:19",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 35,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Dwarf Cannon"
+   ]
+  },
+  {
+   "task": "Kill a Fever Spider on Braindeath Island.",
+   "check": "p1180:20",
+   "kill": "Fever Spider",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Use an ectophial to return to Port Phasmatys.",
+   "check": "p1180:21",
+   "quests": [
+    "Ghosts Ahoy"
+   ]
+  },
+  {
+   "task": "Mix a Guthix Balance potion while in Morytania.",
+   "check": "p1180:22",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 22,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "In Aid of the Myreque"
+   ]
+  }
+ ],
+ "DIARY_VARROCK_EASY": [
+  {
+   "task": "Browse Thessalia's store.",
+   "check": "p1176:1"
+  },
+  {
+   "task": "Have Aubury teleport you to the Essence mine.",
+   "check": "p1176:2",
+   "quests": [
+    "Rune Mysteries"
+   ]
+  },
+  {
+   "task": "Mine some Iron in the south-east mining patch near Varrock.",
+   "check": "p1176:3",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Make a normal plank at the Sawmill.",
+   "check": "p1176:4"
+  },
+  {
+   "task": "Enter the second level of the Stronghold of Security.",
+   "check": "p1176:5"
+  },
+  {
+   "task": "Jump over the fence south of Varrock.",
+   "check": "p1176:6",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 13,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop down a dying tree in the Lumber Yard.",
+   "check": "p1176:7"
+  },
+  {
+   "task": "Buy a newspaper.",
+   "check": "p1176:8"
+  },
+  {
+   "task": "Give a dog a bone!",
+   "check": "p1176:9"
+  },
+  {
+   "task": "Spin a bowl on the pottery wheel and fire it in the oven in Barb Village.",
+   "check": "p1176:10",
+   "skills": [
+    {
+     "skill": "CRAFTING",
+     "level": 8,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Speak to Haig Halen after obtaining at least 50 Kudos.",
+   "check": "p1176:11"
+  },
+  {
+   "task": "Craft some Earth runes from Essence.",
+   "check": "p1176:12",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 9,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch some trout in the River Lum at Barbarian Village.",
+   "check": "p1176:13",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Steal from the Tea stall in Varrock.",
+   "check": "p1176:14",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 5,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_VARROCK_ELITE": [
+  {
+   "task": "Create a super combat potion in Varrock west bank.",
+   "check": "p1177:7",
+   "skills": [
+    {
+     "skill": "HERBLORE",
+     "level": 90,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Druidic Ritual"
+   ]
+  },
+  {
+   "task": "Use Lunar magic to make 20 mahogany planks at the Lumberyard.",
+   "check": "p1177:8",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 86,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Dream Mentor"
+   ]
+  },
+  {
+   "task": "Bake a summer pie in the Cooking Guild.",
+   "check": "p1177:9",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 95,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith and fletch ten rune darts within Varrock.",
+   "check": "p1177:10",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 89,
+     "boostable": false
+    },
+    {
+     "skill": "FLETCHING",
+     "level": 81,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Tourist Trap"
+   ]
+  },
+  {
+   "task": "Craft 100 or more earth runes simultaneously from Essence without the use of Extracts.",
+   "check": "p1177:11",
+   "skills": [
+    {
+     "skill": "RUNECRAFT",
+     "level": 78,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_VARROCK_HARD": [
+  {
+   "task": "Trade furs with the Fancy Dress Seller for a spottier cape and equip it.",
+   "check": "p1176:29",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 66,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Speak to Orlando Smith when you have achieved 153 Kudos.",
+   "check": "p1176:30"
+  },
+  {
+   "task": "Make a Waka canoe near Edgeville.",
+   "check": "p1176:31",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 57,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Teleport to Paddewwa.",
+   "check": "p1177:0",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 54,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Desert Treasure I"
+   ]
+  },
+  {
+   "task": "Teleport to Barbarian Village with a skull sceptre.",
+   "check": "p1177:1"
+  },
+  {
+   "task": "Chop some yew logs in Varrock and burn them at the top of the Varrock church.",
+   "check": "p1177:2",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have the Varrock estate agent decorate your house with Fancy Stone.",
+   "check": "p1177:3",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Collect at least 2 yew roots from the Tree patch in Varrock Palace.",
+   "check": "p1177:4",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 68,
+     "boostable": false
+    },
+    {
+     "skill": "WOODCUTTING",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Pray at the altar in Varrock palace with Smite active.",
+   "check": "p1177:5",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 52,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Squeeze through the obstacle pipe in Edgeville dungeon.",
+   "check": "p1177:6",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 51,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_VARROCK_MEDIUM": [
+  {
+   "task": "Have the Apothecary in Varrock make you a strength potion.",
+   "check": "p1176:15"
+  },
+  {
+   "task": "Enter the Champions' Guild.",
+   "check": "p1176:16"
+  },
+  {
+   "task": "Select a colour for your kitten.",
+   "check": "p1176:18",
+   "quests": [
+    "Gertrude's Cat",
+    "Garden of Tranquillity"
+   ]
+  },
+  {
+   "task": "Use the spirit tree north of Varrock.",
+   "check": "p1176:19",
+   "quests": [
+    "Tree Gnome Village"
+   ]
+  },
+  {
+   "task": "Perform the 4 emotes from the Stronghold of Security.",
+   "check": "p1176:20"
+  },
+  {
+   "task": "Enter the Tolna dungeon after completing A Soul's Bane.",
+   "check": "p1176:21",
+   "quests": [
+    "A Soul's Bane"
+   ]
+  },
+  {
+   "task": "Teleport to the digsite using a Digsite pendant.",
+   "check": "p1176:22",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 49,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Dig Site"
+   ]
+  },
+  {
+   "task": "Cast the teleport to Varrock spell.",
+   "check": "p1176:23",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 25,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Get a Slayer task from Vannaka.",
+   "check": "p1176:24"
+  },
+  {
+   "task": "Make 20 Mahogany Planks in one go.",
+   "check": "p1176:25"
+  },
+  {
+   "task": "Pick a White tree fruit.",
+   "check": "p1176:26",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 25,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Garden of Tranquillity"
+   ]
+  },
+  {
+   "task": "Use the balloon to travel from Varrock.",
+   "check": "p1176:27",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 30,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 40,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Enlightened Journey"
+   ]
+  },
+  {
+   "task": "Complete a lap of the Varrock Agility course.",
+   "check": "p1176:28",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 30,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_WESTERN_PROVINCES_EASY": [
+  {
+   "task": "Catch a Copper Longtail.",
+   "check": "p1182:1",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 9,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a novice game of Pest Control.",
+   "check": "p1182:2"
+  },
+  {
+   "task": "Mine some Iron Ore near Piscatoris.",
+   "check": "p1182:3",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Gnome agility course.",
+   "check": "p1182:4"
+  },
+  {
+   "task": "Score a goal in a Gnomeball match.",
+   "check": "p1182:5"
+  },
+  {
+   "task": "Claim any Chompy bird hat from Rantz.",
+   "check": "p1182:6",
+   "quests": [
+    "Big Chompy Bird Hunting"
+   ]
+  },
+  {
+   "task": "Teleport to Pest Control using the Minigame Teleport.",
+   "check": "p1182:7"
+  },
+  {
+   "task": "Collect a swamp toad at the Gnome Stronghold.",
+   "check": "p1182:8"
+  },
+  {
+   "task": "Have Brimstail teleport you to the Essence Mine.",
+   "check": "p1182:9",
+   "quests": [
+    "Rune Mysteries"
+   ]
+  },
+  {
+   "task": "Fletch an Oak Shortbow in the Gnome Stronghold.",
+   "check": "p1182:10",
+   "skills": [
+    {
+     "skill": "FLETCHING",
+     "level": 20,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Terrorbird in the Terrorbird enclosure.",
+   "check": "p1182:11",
+   "kill": "Terrorbird"
+  }
+ ],
+ "DIARY_WESTERN_PROVINCES_ELITE": [
+  {
+   "task": "Fletch a Magic Longbow in Tirannwn.",
+   "check": "p1183:6",
+   "skills": [
+    {
+     "skill": "FLETCHING",
+     "level": 85,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill the Thermonuclear Smoke Devil.",
+   "check": "p1183:7",
+   "kill": "Thermonuclear Smoke Devil",
+   "skills": [
+    {
+     "skill": "SLAYER",
+     "level": 93,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have Prissy Scilla protect your Magic tree.",
+   "check": "p1183:8",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Use the Elven overpass advanced cliffside shortcut.",
+   "check": "p1183:9",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 85,
+     "boostable": true
+    }
+   ],
+   "quests": [
+    "Underground Pass"
+   ]
+  },
+  {
+   "task": "Equip any complete void set.",
+   "check": "p1183:12",
+   "skills": [
+    {
+     "skill": "PRAYER",
+     "level": 22,
+     "boostable": false
+    },
+    {
+     "skill": "ATTACK",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "DEFENCE",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "HITPOINTS",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "RANGED",
+     "level": 42,
+     "boostable": false
+    },
+    {
+     "skill": "MAGIC",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Claim a Chompy bird hat from Rantz after registering at least 1,000 kills.",
+   "check": "p1183:13",
+   "quests": [
+    "Big Chompy Bird Hunting"
+   ]
+  },
+  {
+   "task": "Pickpocket an Elf.",
+   "check": "p1183:14",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 85,
+     "boostable": true
+    }
+   ]
+  }
+ ],
+ "DIARY_WESTERN_PROVINCES_HARD": [
+  {
+   "task": "Kill an Elf with a Crystal bow.",
+   "check": "p1182:25",
+   "skills": [
+    {
+     "skill": "RANGED",
+     "level": 70,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Roving Elves"
+   ]
+  },
+  {
+   "task": "Catch and cook a Monkfish in Piscatoris.",
+   "check": "p1182:26",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 62,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 62,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Swan Song"
+   ]
+  },
+  {
+   "task": "Complete a Veteran game of Pest Control.",
+   "check": "p1182:27"
+  },
+  {
+   "task": "Catch a Dashing Kebbit.",
+   "check": "p1182:28",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 69,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Ape Atoll agility course.",
+   "check": "p1182:29",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 48,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Monkey Madness I"
+   ]
+  },
+  {
+   "task": "Chop and burn some Mahogany logs on Ape Atoll.",
+   "check": "p1182:30",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 50,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Monkey Madness I"
+   ]
+  },
+  {
+   "task": "Mine some Adamantite ore in Tirannwn.",
+   "check": "p1182:31",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 70,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Check the health of your Palm tree in Lletya.",
+   "check": "p1183:0",
+   "skills": [
+    {
+     "skill": "FARMING",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Claim a Chompy bird hat from Rantz after registering at least 300 kills.",
+   "check": "p1183:1",
+   "quests": [
+    "Big Chompy Bird Hunting"
+   ]
+  },
+  {
+   "task": "Build an Isafdar painting in your POH Quest hall.",
+   "check": "p1183:2",
+   "skills": [
+    {
+     "skill": "CONSTRUCTION",
+     "level": 65,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Roving Elves"
+   ]
+  },
+  {
+   "task": "Kill Zulrah.",
+   "check": "p1183:3",
+   "kill": "Zulrah"
+  },
+  {
+   "task": "Teleport to Ape Atoll.",
+   "check": "p1183:4",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 64,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Awowogei subquest",
+    "Recipe for Disaster"
+   ]
+  },
+  {
+   "task": "Pickpocket a Gnome.",
+   "check": "p1183:5",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 75,
+     "boostable": true
+    }
+   ]
+  }
+ ],
+ "DIARY_WESTERN_PROVINCES_MEDIUM": [
+  {
+   "task": "Take the agility shortcut from the Grand Tree to Otto's Grotto.",
+   "check": "p1182:12",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 37,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Tree Gnome Village",
+    "The Grand Tree"
+   ]
+  },
+  {
+   "task": "Travel to the Gnome Stronghold by Spirit Tree.",
+   "check": "p1182:13",
+   "quests": [
+    "Tree Gnome Village"
+   ]
+  },
+  {
+   "task": "Trap a Spined Larupia.",
+   "check": "p1182:14",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 31,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Fish some Bass on Ape Atoll.",
+   "check": "p1182:15",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 46,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Monkey Madness I"
+   ]
+  },
+  {
+   "task": "Chop and burn some teak logs on Ape Atoll.",
+   "check": "p1182:16",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 35,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 35,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Monkey Madness I"
+   ]
+  },
+  {
+   "task": "Complete an intermediate game of Pest Control.",
+   "check": "p1182:17"
+  },
+  {
+   "task": "Travel to the Feldip Hills by Gnome Glider.",
+   "check": "p1182:18",
+   "quests": [
+    "The Grand Tree",
+    "One Small Favour"
+   ]
+  },
+  {
+   "task": "Claim a Chompy bird hat from Rantz after registering at least 125 kills.",
+   "check": "p1182:19",
+   "quests": [
+    "Big Chompy Bird Hunting"
+   ]
+  },
+  {
+   "task": "Travel from Eagles' Peak to the Feldip Hills by Eagle.",
+   "check": "p1182:20",
+   "quests": [
+    "Eagles' Peak"
+   ]
+  },
+  {
+   "task": "Make a Chocolate Bomb at the Grand Tree.",
+   "check": "p1182:21",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 42,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a delivery for the Gnome Restaurant.",
+   "check": "p1182:22",
+   "skills": [
+    {
+     "skill": "COOKING",
+     "level": 29,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Turn your small crystal seed into a Crystal saw.",
+   "check": "p1182:23",
+   "quests": [
+    "The Eyes of Glouphrie"
+   ]
+  },
+  {
+   "task": "Mine some Gold ore underneath the Grand Tree.",
+   "check": "p1182:24",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 40,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "The Grand Tree"
+   ]
+  }
+ ],
+ "DIARY_WILDERNESS_EASY": [
+  {
+   "task": "Cast Low Alchemy at the Fountain of Rune.",
+   "check": "p1192:1",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 21,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the Wilderness from the Ardougne or Edgeville lever.",
+   "check": "p1192:2"
+  },
+  {
+   "task": "Pray at the Chaos Altar in the Western Wilderness.",
+   "check": "p1192:3"
+  },
+  {
+   "task": "Enter the Chaos Runecrafting temple.",
+   "check": "p1192:4"
+  },
+  {
+   "task": "Kill a Mammoth in the Wilderness.",
+   "check": "p1192:5",
+   "kill": "Mammoth"
+  },
+  {
+   "task": "Kill an Earth Warrior in the Wilderness beneath Edgeville.",
+   "check": "p1192:6",
+   "kill": "Earth Warrior",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Restore some prayer points at the demonic ruins.",
+   "check": "p1192:7"
+  },
+  {
+   "task": "Enter the King Black Dragon's lair.",
+   "check": "p1192:8"
+  },
+  {
+   "task": "Collect 5 Red spiders' eggs from the Wilderness",
+   "check": "p1192:9"
+  },
+  {
+   "task": "Mine some Iron ore in the Wilderness.",
+   "check": "p1192:10",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 15,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Have the Mage of Zamorak teleport you to the Abyss.",
+   "check": "p1192:11",
+   "quests": [
+    "Enter the Abyss"
+   ]
+  },
+  {
+   "task": "Equip any team cape in the Wilderness.",
+   "check": "p1192:12"
+  }
+ ],
+ "DIARY_WILDERNESS_ELITE": [
+  {
+   "task": "Kill Callisto, Venenatis & Vet'ion.",
+   "check": "p1193:3"
+  },
+  {
+   "task": "Teleport to Ghorrock.",
+   "check": "p1193:5",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 96,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Desert Treasure I"
+   ]
+  },
+  {
+   "task": "Fish and Cook a Dark Crab in the Resource Area.",
+   "check": "p1193:7",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 85,
+     "boostable": false
+    },
+    {
+     "skill": "COOKING",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith a rune scimitar from scratch in the Resource Area.",
+   "check": "p1193:8",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 85,
+     "boostable": false
+    },
+    {
+     "skill": "SMITHING",
+     "level": 90,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Steal from the Rogues' chest.",
+   "check": "p1193:9",
+   "skills": [
+    {
+     "skill": "THIEVING",
+     "level": 84,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Slay a spiritual mage inside the wilderness Godwars Dungeon.",
+   "check": "p1193:10",
+   "kill": "Spiritual mage",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "SLAYER",
+     "level": 83,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Cut and burn some magic logs in the Resource Area.",
+   "check": "p1193:11",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 75,
+     "boostable": false
+    },
+    {
+     "skill": "FIREMAKING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_WILDERNESS_HARD": [
+  {
+   "task": "Cast any of the 3 God spells against another player in the Wilderness.",
+   "check": "p1192:25",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 60,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Mage Arena I"
+   ]
+  },
+  {
+   "task": "Charge an Air Orb.",
+   "check": "p1192:26",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 66,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Catch a Black Salamander in the Wilderness.",
+   "check": "p1192:27",
+   "skills": [
+    {
+     "skill": "HUNTER",
+     "level": 67,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Smith an Adamant scimitar in the Resource Area.",
+   "check": "p1192:28",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 75,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Lava Dragon.",
+   "check": "p1192:29",
+   "kill": "Lava Dragon"
+  },
+  {
+   "task": "Kill the Chaos Elemental.",
+   "check": "p1192:30",
+   "kill": "Chaos Elemental"
+  },
+  {
+   "task": "Kill the Crazy Arc., Chaos Fanatic & Scorpia.",
+   "check": "p1192:31"
+  },
+  {
+   "task": "Take the agility shortcut from Trollheim into the Wilderness.",
+   "check": "p1193:0",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 64,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Spiritual warrior in the Wilderness Godwars Dungeon.",
+   "check": "p1193:1",
+   "kill": "Spiritual warrior",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "SLAYER",
+     "level": 68,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Fish some Raw Lava Eel in the Wilderness.",
+   "check": "p1193:2",
+   "skills": [
+    {
+     "skill": "FISHING",
+     "level": 53,
+     "boostable": false
+    },
+    {
+     "skill": "HERBLORE",
+     "level": 25,
+     "boostable": false
+    }
+   ]
+  }
+ ],
+ "DIARY_WILDERNESS_MEDIUM": [
+  {
+   "task": "Mine some Mithril ore in the wilderness.",
+   "check": "p1192:13",
+   "skills": [
+    {
+     "skill": "MINING",
+     "level": 55,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Chop some yew logs from a fallen Ent.",
+   "check": "p1192:14",
+   "skills": [
+    {
+     "skill": "WOODCUTTING",
+     "level": 61,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Enter the Wilderness Godwars Dungeon.",
+   "check": "p1192:15",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Complete a lap of the Wilderness Agility course.",
+   "check": "p1192:16",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 52,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Green Dragon.",
+   "check": "p1192:18",
+   "kill": "Green Dragon"
+  },
+  {
+   "task": "Kill an Ankou in the Wilderness.",
+   "check": "p1192:19",
+   "kill": "Ankou"
+  },
+  {
+   "task": "Charge an Earth Orb.",
+   "check": "p1192:20",
+   "skills": [
+    {
+     "skill": "MAGIC",
+     "level": 60,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Kill a Bloodveld in the Wilderness Godwars Dungeon.",
+   "check": "p1192:21",
+   "kill": "Bloodveld",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "STRENGTH",
+     "level": 60,
+     "boostable": false
+    },
+    {
+     "skill": "SLAYER",
+     "level": 50,
+     "boostable": false
+    }
+   ]
+  },
+  {
+   "task": "Talk to the Emblem Trader in Edgeville about emblems. (He's just north of the bank)",
+   "check": "p1192:22"
+  },
+  {
+   "task": "Smith a Golden helmet in the Resource Area.",
+   "check": "p1192:23",
+   "skills": [
+    {
+     "skill": "SMITHING",
+     "level": 50,
+     "boostable": false
+    }
+   ],
+   "quests": [
+    "Between a Rock..."
+   ]
+  },
+  {
+   "task": "Open the Muddy Chest in the lava maze.",
+   "check": "p1192:24",
+   "skills": [
+    {
+     "skill": "AGILITY",
+     "level": 82,
+     "boostable": false
+    }
+   ]
+  }
+ ]
+}
